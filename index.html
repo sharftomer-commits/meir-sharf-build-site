@@ -415,6 +415,8 @@ button{font:inherit;color:inherit}
 .prj .head .note{margin-top:clamp(22px,2vw,32px)}
 .rail{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(240px,min(28vw,(100svh - 580px) * .8),520px);gap:var(--gut);overflow-x:auto;scroll-snap-type:x mandatory;padding:24px var(--g) 8px;scroll-padding-inline:var(--g);scrollbar-width:none;cursor:grab}
 .rail::-webkit-scrollbar{display:none}
+@media (min-width:901px){.rail{grid-auto-columns:calc((100% - 4 * var(--gut)) / 5);cursor:auto}.rail .pj .ph{max-height:calc(100svh - 500px);min-height:300px}.prj .rail-ctl{display:none}}
+.prj .head .note{font-size:var(--f-lead);line-height:1.55;max-width:34em}
 .rail.drag{cursor:grabbing;scroll-snap-type:none}
 .pj{scroll-snap-align:start;display:block;color:var(--off);text-decoration:none}
 .pj .ph{position:relative;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:#22364B;transform-origin:50% 100%;transition:transform 1s var(--e-out),box-shadow 1s var(--e-out)}
