@@ -175,12 +175,13 @@ button{font:inherit;color:inherit}
 /* a slow dissolve, no zoom: the next photograph fades in over the last, which stays until it is covered */
 .slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.8s cubic-bezier(.45,0,.25,1)}
 .slide img{width:100%;height:100%;object-fit:cover}
+/* legibility: a soft navy fall-off from the top (and a little at the foot), the photographs stay bright */
+.hero-media::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(27,40,56,.66) 0%,rgba(27,40,56,.34) 30%,rgba(27,40,56,0) 58%),linear-gradient(0deg,rgba(27,40,56,.4) 0%,rgba(27,40,56,0) 35%)}
 .slide.on{opacity:1;z-index:1}
 
 .slide.was{opacity:1;z-index:0}
 
 .slide:first-child img{object-position:62% 50%}
-.hero-media::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(to top,rgba(27,40,56,.78) 0%,rgba(27,40,56,.42) 34%,rgba(27,40,56,0) 62%),linear-gradient(rgba(27,40,56,.42),rgba(27,40,56,0) 22%)}
 .hero-in{position:absolute;inset:0;padding-bottom:clamp(28px,4vw,56px)}
 .hero-in .grid{height:100%;align-content:end;align-items:end;row-gap:28px;position:relative}
 /* the headline holds the middle of the screen */
@@ -613,7 +614,6 @@ form .btn{justify-self:start;margin-top:20px}
   .head .n{padding-top:22px}
   .hero{min-height:600px}
   .slide:first-child img{object-position:70% 50%}
-  .hero-media::after{background:linear-gradient(to top,rgba(27,40,56,.85) 0%,rgba(27,40,56,.45) 45%,rgba(27,40,56,.1) 75%),linear-gradient(rgba(27,40,56,.45),rgba(27,40,56,0) 22%)}
   .hero-h{position:static;transform:none;width:auto;order:-2;margin-bottom:auto;padding-top:calc(72px + 10px)}
   .hero-in .grid{align-content:stretch;display:flex;flex-direction:column;justify-content:flex-end}
   .hero h1{font-size:clamp(36px,10vw,54px);line-height:1.06}
