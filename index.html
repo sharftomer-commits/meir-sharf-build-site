@@ -127,6 +127,11 @@ button{font:inherit;color:inherit}
 /* WhatsApp sits beside the contact button until the page moves, then it goes to the corner */
 .wa-h{display:grid;place-items:center;width:53px;height:53px;border-radius:50%;background:var(--steel);overflow:hidden;transition:width .55s var(--e-out),opacity .4s var(--e-out),transform .55s var(--e-out),margin .55s var(--e-out)}
 .wa-h svg{width:26px;height:26px;fill:#fff;flex:none}
+.ig{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;color:inherit;border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 35%,transparent);transition:transform var(--t-ui) var(--e-out),background-color var(--t-ui),color var(--t-ui)}
+.ig svg{width:21px;height:21px}
+.ig:hover{transform:translateY(-2px);background:var(--navy);color:var(--off);border-color:var(--navy)}
+.top.dark .ig:hover{background:var(--off);color:var(--navy);border-color:var(--off)}
+.foot .fnav a.fig{gap:8px}.foot .fnav .fig svg{width:20px;height:20px}
 .wa-h:hover{transform:translateY(-2px);background:var(--navy)}
 .top.dark .wa-h:hover{background:var(--off)}.top.dark .wa-h:hover svg{fill:var(--navy)}
 .scrolled .wa-h{width:0;opacity:0;transform:scale(.6);margin-inline-start:-12px;pointer-events:none}
@@ -714,6 +719,7 @@ form .btn{justify-self:start;margin-top:20px}
       <a href="#faq">שאלות</a>
     </nav>
     <div class="act">
+      <a class="ig" href="https://www.instagram.com/meirsharfbuild" target="_blank" rel="noopener" aria-label="מאיר שרף בנייה באינסטגרם"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/></svg></a>
       <a class="wa-h" href="https://wa.me/972542885044?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%93%D7%A8%D7%9A%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%93%D7%91%D7%A8%20%D7%A2%D7%9C%20%D7%94%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98%20%D7%A9%D7%9C%D7%99." aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41Z"/></svg></a>
       <a class="pill" href="#contact">צרו קשר</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="sheet" aria-label="תפריט"><i></i><i></i></button>
@@ -735,6 +741,7 @@ form .btn{justify-self:start;margin-top:20px}
     <a href="#projects" style="--i:2">עבודות</a>
     <a href="#process" style="--i:3">תהליך</a>
     <a href="#faq" style="--i:4">שאלות</a>
+    <a class="sig" href="https://www.instagram.com/meirsharfbuild" target="_blank" rel="noopener" style="--i:5">אינסטגרם</a>
   </nav>
   <div class="tiles">
     <a class="tile" href="p-tel-aviv.html"><img src="hd/p2.jpg" alt="" loading="lazy" sizes="(max-width:900px) 62vw, 30vw"><span class="t"><span><h3>שיפוץ קומפלט לדירה</h3><small>תל אביב</small></span></span></a>
@@ -986,6 +993,7 @@ form .btn{justify-self:start;margin-top:20px}
       <a href="#projects">עבודות</a>
       <a href="#process">תהליך</a>
       <a href="#faq">שאלות</a>
+      <a class="fig" href="https://www.instagram.com/meirsharfbuild" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/></svg><span>אינסטגרם</span></a>
     </nav>
     <div class="info">
       <p class="area">אזור פעילות: <span>השרון והמרכז</span></p>
