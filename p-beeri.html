@@ -826,6 +826,15 @@ form .btn{justify-self:start;margin-top:20px}
 .pj-hero{padding-bottom:clamp(56px,6vw,110px)}
 .pj-hero+.grp{padding-top:clamp(56px,6vw,110px)}
 
+/* round 18: the gallery ~30% smaller, centred, with generous gaps */
+@media (min-width:561px){
+  .grp .gal{max-width:70%;margin-inline:auto}
+  .gal{column-gap:clamp(32px,4.4vw,84px)}
+  .gal .col{row-gap:clamp(40px,3.6vw,68px)}
+  .gal.c3 .col[data-sp="1"]{padding-top:clamp(42px,6.3vw,126px)}
+  .gal.c2 .col[data-sp="1"]{padding-top:clamp(56px,8.4vw,168px)}
+}
+
 </style>
 </head>
 <body class="pjp">
