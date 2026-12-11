@@ -125,8 +125,8 @@ button{font:inherit;color:inherit}
 /* WhatsApp sits beside the contact button until the page moves, then it goes to the corner */
 .wa-h{display:grid;place-items:center;width:53px;height:53px;border-radius:50%;background:var(--steel);overflow:hidden;transition:width .55s var(--e-out),opacity .4s var(--e-out),transform .55s var(--e-out),margin .55s var(--e-out)}
 .wa-h svg{width:26px;height:26px;fill:#fff;flex:none}
-.ig{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;color:inherit;border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 35%,transparent);transition:transform var(--t-ui) var(--e-out),background-color var(--t-ui),color var(--t-ui)}
-.ig svg{width:21px;height:21px}
+.ig{display:grid;place-items:center;width:53px;height:53px;flex:none;border-radius:50%;color:inherit;border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 35%,transparent);transition:transform var(--t-ui) var(--e-out),background-color var(--t-ui),color var(--t-ui)}
+.ig svg{width:26px;height:26px}
 .ig:hover{transform:translateY(-2px);background:var(--navy);color:var(--off);border-color:var(--navy)}
 .top.dark .ig:hover{background:var(--off);color:var(--navy);border-color:var(--off)}
 .foot .fnav a.fig{gap:8px}.foot .fnav .fig svg{width:20px;height:20px}
@@ -602,6 +602,7 @@ form .btn{justify-self:start;margin-top:20px}
   .top.float .wrap{--hh:64px;height:64px}
   .brand{height:50px}
   .wa-h{width:46px;height:46px}.wa-h svg{width:24px;height:24px}
+  .ig{width:46px;height:46px}.ig svg{width:24px;height:24px}
   .mega{display:none}
   .head,.one,.faq .grid,.proc .grid,.ct .grid,.foot .grid,.hero-in .grid,.svc-g,.pts,.dp{grid-template-columns:1fr}
   .head>*,.one>*,.faq .grid>*,.proc .grid>*,.ct .grid>*,.foot .grid>*,.hero-in .grid>*,.svc-g>*,.dp>*{grid-column:1 / -1 !important}
