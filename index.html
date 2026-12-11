@@ -416,8 +416,11 @@ button{font:inherit;color:inherit}
 .pj .ph img{width:100%;height:100%;object-fit:cover;transform-origin:50% 100%;transition:transform 1.4s var(--e-out)}
 .pj:not(.still):hover .ph{transform:translateY(-10px);box-shadow:0 28px 50px rgba(0,0,0,.28)}
 .pj:not(.still):hover .ph img{transform:scale(1.06)}
-.pj .t{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-top:18px}
+.pj .t{display:flex;align-items:flex-start;justify-content:space-between;gap:clamp(18px,1.6vw,24px);margin-top:18px}
+.pj .t>span:first-child{flex:1;min-width:0}
+.pj h3{text-wrap:balance}
 .pj h3{font-weight:300;font-size:clamp(22px,1.7vw,30px);line-height:1.15}
+@media (max-width:900px){.pj h3{font-size:22px}}
 .pj small{display:block;margin-top:6px;font-size:15px;color:var(--mute-d)}
 .pj small.cr{margin-top:12px;font-size:14px;line-height:1.6}
 .pj small.cr a{color:var(--off)}
@@ -1030,7 +1033,7 @@ const noWidow = el => { const tn = []; const w = document.createTreeWalker(el, N
     let k = v.length; while (need > 0) { const m = v.slice(0, k).search(/[ \t\n\r]+[^ \t\n\r]*$/); if (m < 0) break;
       const end = v.slice(m).match(/^[ \t\n\r]+/)[0].length; v = v.slice(0, m) + '\u00A0' + v.slice(m + end); k = m; need--; }
     t.textContent = v; if (need > 0 && i > 0 && /[^ \t\n\r]/.test(v)) { /* words continue into the node before */ } } };
-$$('main p, main h3, main h4, main summary, .hero h1 .s, .read h2, .fill').forEach(el => { if (!el.closest('.contacts,.who,form,.cmp-frame,.meta')) noWidow(el); });
+$$('main p, main h3, main h4, main summary, .hero h1 .s, .read h2, .fill').forEach(el => { if (!el.closest('.contacts,.who,form,.cmp-frame,.meta,.rail')) noWidow(el); });
 const LN = $$('[data-ln]'); LN.forEach(split); $$('.read h2, .fill').forEach(split);
 const relines = () => LN.forEach(lines);
 (document.fonts ? document.fonts.ready : Promise.resolve()).then(relines); relines();
