@@ -257,6 +257,11 @@ button{font:inherit;color:inherit}
 .pt .k{font-size:var(--f-label);font-weight:500;color:var(--steel);margin-bottom:18px}
 .pt .prose{display:grid;gap:1em;color:var(--mute);max-width:34em;font-size:var(--f-lead);line-height:1.6}
 .pt .prose p:first-child{color:var(--navy);font-size:clamp(21px,1.55vw,27px);line-height:1.5}
+.pt h3 a{color:inherit}
+.pt-ph a{display:block;width:100%;height:100%}
+a.pm{display:block;cursor:pointer}
+a.pm:hover img{transform:scale(1.03)}
+.about .team-more{margin-top:22px;color:var(--steel)}
 .pt h3{font-weight:300;font-size:var(--f-h2);line-height:1.05;letter-spacing:-.012em}
 .pt .contacts{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin-top:22px;color:var(--mute);font-size:var(--f-lead)}
 .pt .contacts a{min-height:40px;display:inline-flex;align-items:center}
@@ -717,7 +722,7 @@ form .btn{justify-self:start;margin-top:20px}
   <div class="wrap">
     <a class="brand" href="#top" aria-label="מאיר שרף בנייה בע״מ, לראש העמוד"><span class="lc"><svg viewBox="0 -6 3304 966" aria-hidden="true" focusable="false"><g transform="translate(2160 0) scale(1.296)"><g stroke="#1B2838" stroke-width="5"><line class="ln lg" x1="880" y1="730" x2="0" y2="730" pathLength="1"/><line class="ln lv" x1="809" y1="730" x2="809" y2="15" pathLength="1"/><line class="ln ld" x1="878" y1="270" x2="425" y2="3" pathLength="1"/></g><polygon points="380,90 430,63 808,285 808,730 383,730" fill="#1B2838" fill-opacity=".1"/><image href="logo/L.png" x="140" y="457" width="426" height="233"/><path d="M60,580V260L180,197V65H235V168L430,63L768,262V690H305V660H738V338L380,127L90,275V580Z" fill="#1B2838"/></g><image href="logo/T.png" x="668" y="363" width="1347" height="138"/><image href="logo/B.png" x="23" y="626" width="1983" height="182"/></svg></span><span class="lw"><svg viewBox="0 -6 3304 966" aria-hidden="true" focusable="false"><g transform="translate(2160 0) scale(1.296)"><g stroke="#F4F1EA" stroke-width="5"><line class="ln lg" x1="880" y1="730" x2="0" y2="730" pathLength="1"/><line class="ln lv" x1="809" y1="730" x2="809" y2="15" pathLength="1"/><line class="ln ld" x1="878" y1="270" x2="425" y2="3" pathLength="1"/></g><polygon points="380,90 430,63 808,285 808,730 383,730" fill="#F4F1EA" fill-opacity=".16"/><image href="logo/LW.png" x="140" y="457" width="426" height="233"/><path d="M60,580V260L180,197V65H235V168L430,63L768,262V690H305V660H738V338L380,127L90,275V580Z" fill="#F4F1EA"/></g><image href="logo/TW.png" x="668" y="363" width="1347" height="138"/><image href="logo/BW.png" x="23" y="626" width="1983" height="182"/></svg></span><span class="ic"><svg viewBox="0 -6 880 750" aria-hidden="true" focusable="false"><g stroke="#1B2838" stroke-width="5"><line class="ln lg" x1="880" y1="730" x2="0" y2="730" pathLength="1"/><line class="ln lv" x1="809" y1="730" x2="809" y2="15" pathLength="1"/><line class="ln ld" x1="878" y1="270" x2="425" y2="3" pathLength="1"/></g><polygon points="380,90 430,63 808,285 808,730 383,730" fill="#1B2838" fill-opacity=".1"/><image href="logo/L.png" x="140" y="457" width="426" height="233"/><path d="M60,580V260L180,197V65H235V168L430,63L768,262V690H305V660H738V338L380,127L90,275V580Z" fill="#1B2838"/></svg></span><span class="iw"><svg viewBox="0 -6 880 750" aria-hidden="true" focusable="false"><g stroke="#F4F1EA" stroke-width="5"><line class="ln lg" x1="880" y1="730" x2="0" y2="730" pathLength="1"/><line class="ln lv" x1="809" y1="730" x2="809" y2="15" pathLength="1"/><line class="ln ld" x1="878" y1="270" x2="425" y2="3" pathLength="1"/></g><polygon points="380,90 430,63 808,285 808,730 383,730" fill="#F4F1EA" fill-opacity=".16"/><image href="logo/LW.png" x="140" y="457" width="426" height="233"/><path d="M60,580V260L180,197V65H235V168L430,63L768,262V690H305V660H738V338L380,127L90,275V580Z" fill="#F4F1EA"/></svg></span></a>
     <nav class="nav" aria-label="ניווט ראשי">
-      <a href="#family">אודות</a>
+      <a href="team.html">אודות</a>
       <a href="#services">שירותים</a>
       <a class="dd" href="#projects" aria-expanded="false" aria-controls="mega">פרויקטים<svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>
       <a href="#process">תהליך</a>
@@ -741,7 +746,7 @@ form .btn{justify-self:start;margin-top:20px}
 </div>
 <div class="sheet" id="sheet" aria-hidden="true">
   <nav aria-label="ניווט בנייד">
-    <a href="#family" style="--i:0">אודות</a>
+    <a href="team.html" style="--i:0">אודות</a>
     <a href="#services" style="--i:1">שירותים</a>
     <a href="#projects" style="--i:2">פרויקטים</a>
     <a href="#process" style="--i:3">תהליך</a>
@@ -836,13 +841,14 @@ form .btn{justify-self:start;margin-top:20px}
             <p>לכל פרויקט יש אחד מאיתנו שמרכז את הקשר השוטף עם הלקוח, כדי לשמור על רציפות, סדר וכתובת ברורה.</p>
             <p>מאחוריו נמצאים כולם נוכחים בשטח, מעורבים וזמינים לאורך הדרך.</p>
           </div>
+          <a class="tlink team-more" href="team.html"><span>להכיר את הצוות</span></a>
         </article>
-        <article class="pt" data-fd><figure class="pt-ph frame-i"><img src="hd/meir.jpg" alt="מאיר שרף" loading="lazy"></figure><h3>מאיר שרף</h3><div class="contacts"><a class="ul ltr" href="tel:+972542611144">054-261-1144</a><a class="ul" href="mailto:meirsharf@gmail.com">meirsharf@gmail.com</a></div></article>
-        <article class="pt" data-fd><figure class="pt-ph frame-i"><img src="hd/bar.jpg" alt="בר שרף" loading="lazy"></figure><h3>בר שרף</h3><div class="contacts"><a class="ul ltr" href="tel:+972542611146">054-261-1146</a><a class="ul" href="mailto:sharfbar16@gmail.com">sharfbar16@gmail.com</a></div></article>
-        <article class="pt" data-fd><figure class="pt-ph frame-i"><img src="hd/tomer.jpg" alt="תומר שרף" loading="lazy"></figure><h3>תומר שרף</h3><div class="contacts"><a class="ul ltr" href="tel:+972542885044">054-288-5044</a><a class="ul" href="mailto:sharftomer@gmail.com">sharftomer@gmail.com</a></div></article>
+        <article class="pt" data-fd><figure class="pt-ph frame-i"><a href="team-meir.html" tabindex="-1"><img src="hd/meir.jpg" alt="מאיר שרף" loading="lazy"></a></figure><h3><a class="ul" href="team-meir.html">מאיר שרף</a></h3><div class="contacts"><a class="ul ltr" href="tel:+972542611144">054-261-1144</a><a class="ul" href="mailto:meirsharf@gmail.com">meirsharf@gmail.com</a></div></article>
+        <article class="pt" data-fd><figure class="pt-ph frame-i"><a href="team-bar.html" tabindex="-1"><img src="hd/bar.jpg" alt="בר שרף" loading="lazy"></a></figure><h3><a class="ul" href="team-bar.html">בר שרף</a></h3><div class="contacts"><a class="ul ltr" href="tel:+972542611146">054-261-1146</a><a class="ul" href="mailto:sharfbar16@gmail.com">sharfbar16@gmail.com</a></div></article>
+        <article class="pt" data-fd><figure class="pt-ph frame-i"><a href="team-tomer.html" tabindex="-1"><img src="hd/tomer.jpg" alt="תומר שרף" loading="lazy"></a></figure><h3><a class="ul" href="team-tomer.html">תומר שרף</a></h3><div class="contacts"><a class="ul ltr" href="tel:+972542885044">054-288-5044</a><a class="ul" href="mailto:sharftomer@gmail.com">sharftomer@gmail.com</a></div></article>
       </div>
       <div class="pts-media" aria-hidden="true">
-        <div class="pm-frame"><div class="pm on"><img src="hd/team.jpg" alt="" loading="lazy"></div><div class="pm"><img src="hd/meir.jpg" alt="" loading="lazy"></div><div class="pm"><img src="hd/bar.jpg" alt="" loading="lazy"></div><div class="pm"><img src="hd/tomer.jpg" alt="" loading="lazy"></div></div>
+        <div class="pm-frame"><div class="pm on"><img src="hd/team.jpg" alt="" loading="lazy"></div><a class="pm" href="team-meir.html" tabindex="-1"><img src="hd/meir.jpg" alt="" loading="lazy"></a><a class="pm" href="team-bar.html" tabindex="-1"><img src="hd/bar.jpg" alt="" loading="lazy"></a><a class="pm" href="team-tomer.html" tabindex="-1"><img src="hd/tomer.jpg" alt="" loading="lazy"></a></div>
       </div>
     </div>
   </div>
@@ -973,9 +979,9 @@ form .btn{justify-self:start;margin-top:20px}
       <i class="ct-ln" aria-hidden="true"></i>
       <p data-fd style="--d:150">לא צריך להגיע עם כל התשובות. מספיק לדעת שרוצים להתחיל אנחנו נדע לשאול, להבין ולכוון אתכם משם.</p>
       <div class="who" data-fd style="--d:250">
-        <div><h3>מאיר שרף</h3><a class="ul ltr" href="tel:+972542611144">054-261-1144</a><a class="ul" href="mailto:meirsharf@gmail.com">meirsharf@gmail.com</a></div>
-        <div><h3>בר שרף</h3><a class="ul ltr" href="tel:+972542611146">054-261-1146</a><a class="ul" href="mailto:sharfbar16@gmail.com">sharfbar16@gmail.com</a></div>
-        <div><h3>תומר שרף</h3><a class="ul ltr" href="tel:+972542885044">054-288-5044</a><a class="ul" href="mailto:sharftomer@gmail.com">sharftomer@gmail.com</a></div>
+        <div><h3><a class="ul" href="team-meir.html">מאיר שרף</a></h3><a class="ul ltr" href="tel:+972542611144">054-261-1144</a><a class="ul" href="mailto:meirsharf@gmail.com">meirsharf@gmail.com</a></div>
+        <div><h3><a class="ul" href="team-bar.html">בר שרף</a></h3><a class="ul ltr" href="tel:+972542611146">054-261-1146</a><a class="ul" href="mailto:sharfbar16@gmail.com">sharfbar16@gmail.com</a></div>
+        <div><h3><a class="ul" href="team-tomer.html">תומר שרף</a></h3><a class="ul ltr" href="tel:+972542885044">054-288-5044</a><a class="ul" href="mailto:sharftomer@gmail.com">sharftomer@gmail.com</a></div>
       </div>
     </div>
     <form id="form" novalidate data-fd style="--d:200">
@@ -995,7 +1001,7 @@ form .btn{justify-self:start;margin-top:20px}
   <div class="wrap grid">
     <a class="big" href="#top" aria-label="מאיר שרף בנייה בע״מ, לראש העמוד"><svg viewBox="0 -6 3304 966" aria-hidden="true" focusable="false"><g transform="translate(2160 0) scale(1.296)"><g stroke="#1B2838" stroke-width="5"><line class="ln lg" x1="880" y1="730" x2="0" y2="730" pathLength="1"/><line class="ln lv" x1="809" y1="730" x2="809" y2="15" pathLength="1"/><line class="ln ld" x1="878" y1="270" x2="425" y2="3" pathLength="1"/></g><polygon points="380,90 430,63 808,285 808,730 383,730" fill="#1B2838" fill-opacity=".1"/><image href="logo/L.png" x="140" y="457" width="426" height="233"/><path d="M60,580V260L180,197V65H235V168L430,63L768,262V690H305V660H738V338L380,127L90,275V580Z" fill="#1B2838"/></g><image href="logo/T.png" x="668" y="363" width="1347" height="138"/><image href="logo/B.png" x="23" y="626" width="1983" height="182"/></svg></a>
     <nav class="fnav" aria-label="ניווט תחתון">
-      <a href="#family">אודות</a>
+      <a href="team.html">אודות</a>
       <a href="#services">שירותים</a>
       <a href="#projects">פרויקטים</a>
       <a href="#process">תהליך</a>
