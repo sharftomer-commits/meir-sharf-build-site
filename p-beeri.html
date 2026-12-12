@@ -278,6 +278,7 @@ a.pm:hover img{transform:scale(1.03)}
 .svc-g{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gut);align-items:start}
 .svc-l{padding-top:0}
 .svc-l{grid-column:1 / 7}
+.svc-more{margin-top:clamp(20px,2vw,32px);color:var(--steel)}
 .svc-list{margin-top:clamp(56px,6vw,104px)}
 .svc-list li{position:relative;padding:clamp(22px,2vw,34px) 0}
 .svc-list li::before{content:"";position:absolute;inset:0 0 auto;height:1px;background:var(--hair);transform-origin:right;transition:transform 1.3s var(--e-io);transition-delay:calc(var(--i,0) * 120ms + 200ms)}
@@ -859,7 +860,7 @@ form .btn{justify-self:start;margin-top:20px}
     <a class="brand" href="index.html" aria-label="מאיר שרף בנייה בע״מ, לראש העמוד"><span class="lc"><svg viewBox="0 -6 3304 966" aria-hidden="true" focusable="false"><g transform="translate(2160 0) scale(1.296)"><g stroke="#1B2838" stroke-width="5"><line class="ln lg" x1="880" y1="730" x2="0" y2="730" pathLength="1"/><line class="ln lv" x1="809" y1="730" x2="809" y2="15" pathLength="1"/><line class="ln ld" x1="878" y1="270" x2="425" y2="3" pathLength="1"/></g><polygon points="380,90 430,63 808,285 808,730 383,730" fill="#1B2838" fill-opacity=".1"/><image href="logo/L.png" x="140" y="457" width="426" height="233"/><path d="M60,580V260L180,197V65H235V168L430,63L768,262V690H305V660H738V338L380,127L90,275V580Z" fill="#1B2838"/></g><image href="logo/T.png" x="668" y="363" width="1347" height="138"/><image href="logo/B.png" x="23" y="626" width="1983" height="182"/></svg></span><span class="lw"><svg viewBox="0 -6 3304 966" aria-hidden="true" focusable="false"><g transform="translate(2160 0) scale(1.296)"><g stroke="#F4F1EA" stroke-width="5"><line class="ln lg" x1="880" y1="730" x2="0" y2="730" pathLength="1"/><line class="ln lv" x1="809" y1="730" x2="809" y2="15" pathLength="1"/><line class="ln ld" x1="878" y1="270" x2="425" y2="3" pathLength="1"/></g><polygon points="380,90 430,63 808,285 808,730 383,730" fill="#F4F1EA" fill-opacity=".16"/><image href="logo/LW.png" x="140" y="457" width="426" height="233"/><path d="M60,580V260L180,197V65H235V168L430,63L768,262V690H305V660H738V338L380,127L90,275V580Z" fill="#F4F1EA"/></g><image href="logo/TW.png" x="668" y="363" width="1347" height="138"/><image href="logo/BW.png" x="23" y="626" width="1983" height="182"/></svg></span><span class="ic"><svg viewBox="0 -6 880 750" aria-hidden="true" focusable="false"><g stroke="#1B2838" stroke-width="5"><line class="ln lg" x1="880" y1="730" x2="0" y2="730" pathLength="1"/><line class="ln lv" x1="809" y1="730" x2="809" y2="15" pathLength="1"/><line class="ln ld" x1="878" y1="270" x2="425" y2="3" pathLength="1"/></g><polygon points="380,90 430,63 808,285 808,730 383,730" fill="#1B2838" fill-opacity=".1"/><image href="logo/L.png" x="140" y="457" width="426" height="233"/><path d="M60,580V260L180,197V65H235V168L430,63L768,262V690H305V660H738V338L380,127L90,275V580Z" fill="#1B2838"/></svg></span><span class="iw"><svg viewBox="0 -6 880 750" aria-hidden="true" focusable="false"><g stroke="#F4F1EA" stroke-width="5"><line class="ln lg" x1="880" y1="730" x2="0" y2="730" pathLength="1"/><line class="ln lv" x1="809" y1="730" x2="809" y2="15" pathLength="1"/><line class="ln ld" x1="878" y1="270" x2="425" y2="3" pathLength="1"/></g><polygon points="380,90 430,63 808,285 808,730 383,730" fill="#F4F1EA" fill-opacity=".16"/><image href="logo/LW.png" x="140" y="457" width="426" height="233"/><path d="M60,580V260L180,197V65H235V168L430,63L768,262V690H305V660H738V338L380,127L90,275V580Z" fill="#F4F1EA"/></svg></span></a>
     <nav class="nav" aria-label="ניווט ראשי">
       <a href="team.html">אודות</a>
-      <a href="index.html#services">שירותים</a>
+      <a href="services.html">שירותים</a>
       <a class="dd" href="index.html#projects" aria-expanded="false" aria-controls="mega">פרויקטים<svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>
       <a href="index.html#process">תהליך</a>
       <a href="index.html#faq">שאלות</a>
@@ -883,7 +884,7 @@ form .btn{justify-self:start;margin-top:20px}
 <div class="sheet" id="sheet" aria-hidden="true">
   <nav aria-label="ניווט בנייד">
     <a href="team.html" style="--i:0">אודות</a>
-    <a href="index.html#services" style="--i:1">שירותים</a>
+    <a href="services.html" style="--i:1">שירותים</a>
     <a href="index.html#projects" style="--i:2">פרויקטים</a>
     <a href="index.html#process" style="--i:3">תהליך</a>
     <a href="index.html#faq" style="--i:4">שאלות</a>
@@ -924,7 +925,7 @@ form .btn{justify-self:start;margin-top:20px}
     <a class="big" href="index.html" aria-label="מאיר שרף בנייה בע״מ, לראש העמוד"><svg viewBox="0 -6 3304 966" aria-hidden="true" focusable="false"><g transform="translate(2160 0) scale(1.296)"><g stroke="#1B2838" stroke-width="5"><line class="ln lg" x1="880" y1="730" x2="0" y2="730" pathLength="1"/><line class="ln lv" x1="809" y1="730" x2="809" y2="15" pathLength="1"/><line class="ln ld" x1="878" y1="270" x2="425" y2="3" pathLength="1"/></g><polygon points="380,90 430,63 808,285 808,730 383,730" fill="#1B2838" fill-opacity=".1"/><image href="logo/L.png" x="140" y="457" width="426" height="233"/><path d="M60,580V260L180,197V65H235V168L430,63L768,262V690H305V660H738V338L380,127L90,275V580Z" fill="#1B2838"/></g><image href="logo/T.png" x="668" y="363" width="1347" height="138"/><image href="logo/B.png" x="23" y="626" width="1983" height="182"/></svg></a>
     <nav class="fnav" aria-label="ניווט תחתון">
       <a href="team.html">אודות</a>
-      <a href="index.html#services">שירותים</a>
+      <a href="services.html">שירותים</a>
       <a href="index.html#projects">פרויקטים</a>
       <a href="index.html#process">תהליך</a>
       <a href="index.html#faq">שאלות</a>
