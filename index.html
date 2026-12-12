@@ -508,6 +508,8 @@ a.pm:hover img{transform:scale(1.03)}
 .area-pin svg{width:24px;height:24px;flex:none;fill:none;stroke:var(--steel);stroke-width:1.6}
 .qa{grid-column:6 / 13}
 .qa details{position:relative}
+.faq-more{grid-column:6 / 13;justify-self:start;margin-top:clamp(20px,2vw,32px);color:var(--steel)}
+@media (max-width:900px){.faq-more{grid-column:1 / -1}}
 .qa details::before,.qa details:last-child::after{content:"";position:absolute;inset:0 0 auto;height:1px;background:var(--hair);transform-origin:right;transition:transform 1.4s var(--e-io);transition-delay:calc(var(--d,0) * 1ms)}
 .qa details:last-child::after{inset:auto 0 0}
 .js .qa details:not(.in)::before,.js .qa details:not(.in):last-child::after{transform:scaleX(0)}
@@ -734,7 +736,7 @@ form .btn{justify-self:start;margin-top:20px}
       <a href="reviews.html">ביקורות</a>
       <a href="credits.html">שותפים</a>
       <a href="#process">תהליך</a>
-      <a href="#faq">שאלות</a>
+      <a href="faq.html">שאלות</a>
     </nav>
     <div class="act">
       <a class="ig" href="https://www.instagram.com/meirsharfbuild" target="_blank" rel="noopener" aria-label="מאיר שרף בנייה באינסטגרם"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/></svg></a>
@@ -760,7 +762,7 @@ form .btn{justify-self:start;margin-top:20px}
     <a href="reviews.html" style="--i:3">ביקורות</a>
     <a href="credits.html" style="--i:4">שותפים</a>
     <a href="#process" style="--i:5">תהליך</a>
-    <a href="#faq" style="--i:6">שאלות</a>
+    <a href="faq.html" style="--i:6">שאלות</a>
     <a class="sig" href="https://www.instagram.com/meirsharfbuild" target="_blank" rel="noopener" style="--i:7">אינסטגרם</a>
   </nav>
   <div class="tiles">
@@ -980,6 +982,7 @@ form .btn{justify-self:start;margin-top:20px}
       <details name="faq" data-fd style="--d:450"><summary>מה קורה אם צריך שינוי במהלך העבודה?<i aria-hidden="true"></i></summary><p class="a">מציגים את האפשרויות והעלות ומתקדמים לאחר אישור מסודר.</p></details>
       <details name="faq" data-fd style="--d:540"><summary>אפשר להישאר בבית במהלך השיפוץ?<i aria-hidden="true"></i></summary><p class="a">תלוי בפרויקט. כשזה קורה מגינים על הרכוש והאזורים שלא בעבודה, אך ככל האפשר ממליצים להימנע ממגורים באזור העבודות.</p></details>
     </div>
+    <a class="tlink faq-more" href="faq.html"><span>לכל השאלות והייעוץ</span></a>
   </div>
 </section>
 
@@ -1020,7 +1023,7 @@ form .btn{justify-self:start;margin-top:20px}
       <a href="reviews.html">ביקורות</a>
       <a href="credits.html">שותפים</a>
       <a href="#process">תהליך</a>
-      <a href="#faq">שאלות</a>
+      <a href="faq.html">שאלות</a>
       <a class="fig" href="https://www.instagram.com/meirsharfbuild" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/></svg><span>אינסטגרם</span></a>
     </nav>
     <div class="info">
