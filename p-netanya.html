@@ -228,6 +228,8 @@ button{font:inherit;color:inherit}
 .hst .frame .zoom{position:absolute;inset:0;transform:scale(var(--k,1));will-change:transform}
 .hst .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;visibility:hidden}
 .hst .frame img.on{visibility:visible}
+.hst .frame::after{content:"";position:absolute;inset:0;z-index:3;background:var(--navy);opacity:calc(var(--q,0) * .45);pointer-events:none}
+@media (min-width:901px){.hst+.about{position:relative;z-index:2;margin-top:-60vh;background:var(--off);border-radius:calc(var(--r) * 2) calc(var(--r) * 2) 0 0;box-shadow:0 -30px 60px rgba(27,40,56,.18)}}
 .hst .tag-x{position:absolute;inset:auto var(--g) clamp(24px,3vw,44px) auto;font-size:var(--f-label);font-weight:500;color:var(--off);opacity:var(--tg,0);transition:opacity .4s}
 .hst .ruler{position:absolute;inset:auto var(--g) clamp(24px,3vw,44px) var(--g);display:none}
 
@@ -846,7 +848,7 @@ form .btn{justify-self:start;margin-top:20px}
     <nav class="nav" aria-label="ניווט ראשי">
       <a href="index.html#family">אודות</a>
       <a href="index.html#services">שירותים</a>
-      <a class="dd" href="index.html#projects" aria-expanded="false" aria-controls="mega">עבודות<svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>
+      <a class="dd" href="index.html#projects" aria-expanded="false" aria-controls="mega">פרויקטים<svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>
       <a href="index.html#process">תהליך</a>
       <a href="index.html#faq">שאלות</a>
     </nav>
@@ -858,7 +860,7 @@ form .btn{justify-self:start;margin-top:20px}
     </div>
   </div>
 </header>
-<div class="mega" id="mega" aria-label="עבודות">
+<div class="mega" id="mega" aria-label="פרויקטים">
   <div class="wrap">
     <a class="tile" style="--i:0" href="p-tel-aviv.html"><img src="hd/t6.jpg" alt="" loading="lazy" sizes="(max-width:900px) 62vw, 22vw"><span class="t"><span><h3>שיפוץ קומפלט לדירה</h3><small>תל אביב</small></span><span class="circ"><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></span></span></a>
     <a class="tile" style="--i:1" href="p-beeri.html"><img src="hd/be/u2.jpg" alt="" loading="lazy" sizes="(max-width:900px) 62vw, 22vw"><span class="t"><span><h3>שיפוץ דירה</h3><small>תל אביב</small></span><span class="circ"><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></span></span></a>
@@ -870,7 +872,7 @@ form .btn{justify-self:start;margin-top:20px}
   <nav aria-label="ניווט בנייד">
     <a href="index.html#family" style="--i:0">אודות</a>
     <a href="index.html#services" style="--i:1">שירותים</a>
-    <a href="index.html#projects" style="--i:2">עבודות</a>
+    <a href="index.html#projects" style="--i:2">פרויקטים</a>
     <a href="index.html#process" style="--i:3">תהליך</a>
     <a href="index.html#faq" style="--i:4">שאלות</a>
     <a class="sig" href="https://www.instagram.com/meirsharfbuild" target="_blank" rel="noopener" style="--i:5">אינסטגרם</a>
@@ -911,7 +913,7 @@ form .btn{justify-self:start;margin-top:20px}
     <nav class="fnav" aria-label="ניווט תחתון">
       <a href="index.html#family">אודות</a>
       <a href="index.html#services">שירותים</a>
-      <a href="index.html#projects">עבודות</a>
+      <a href="index.html#projects">פרויקטים</a>
       <a href="index.html#process">תהליך</a>
       <a href="index.html#faq">שאלות</a>
       <a class="fig" href="https://www.instagram.com/meirsharfbuild" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/></svg><span>אינסטגרם</span></a>
