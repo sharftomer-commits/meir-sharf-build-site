@@ -898,20 +898,20 @@ form .btn{justify-self:start;margin-top:20px}
   .tpp .im{grid-row:3;margin-top:40px}
 }
 
-.svp{padding:calc(var(--hh,96px) + clamp(56px,7vw,130px)) 0 clamp(40px,4vw,72px)}
+.svp{padding:calc(var(--hh,96px) + clamp(28px,3vw,52px)) 0 clamp(24px,2.4vw,40px)}
 .svp .wrap,.svs .wrap{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gut)}
-.svp h1{grid-column:1 / 9;font-weight:300;font-size:clamp(44px,5vw,96px);line-height:1;letter-spacing:-.02em}
-.svp .lead{grid-column:1 / 8;margin-top:clamp(22px,2.2vw,36px);max-width:34em;font-family:var(--ff-d);font-weight:300;font-size:var(--f-h3);line-height:1.35;color:var(--steel)}
-.svp .txt{grid-column:1 / 8;margin-top:clamp(16px,1.6vw,24px);max-width:36em;color:var(--mute);font-size:var(--f-lead);line-height:1.6}
+.svp h1{grid-column:1 / 9;font-weight:300;font-size:clamp(36px,3.6vw,68px);line-height:1;letter-spacing:-.02em}
+.svp .lead{grid-column:1 / 8;margin-top:clamp(12px,1.2vw,20px);max-width:34em;font-family:var(--ff-d);font-weight:300;font-size:var(--f-h3);line-height:1.35;color:var(--steel)}
+.svp .txt{grid-column:1 / 8;margin-top:clamp(8px,.8vw,14px);max-width:36em;color:var(--mute);font-size:var(--f-lead);line-height:1.6}
 .svs{padding:0 0 var(--sp)}
 .svs ul.sv{grid-column:1 / -1;list-style:none;margin:0;padding:0;border-bottom:1px solid var(--hair)}
 .sv>li{border-top:1px solid var(--hair)}
-.sv-h{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gut);align-items:center;width:100%;padding:clamp(26px,2.6vw,44px) 0;background:none;border:0;color:var(--navy);text-align:start;cursor:pointer;font:inherit}
-.sv-h .nm{grid-column:1 / 8;font-family:var(--ff-d);font-weight:300;font-size:calc(var(--f-xl,clamp(40px,4.4vw,80px)) * .75);line-height:1.05;letter-spacing:-.02em}
+.sv-h{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gut);align-items:center;width:100%;padding:clamp(14px,1.3vw,24px) 0;background:none;border:0;color:var(--navy);text-align:start;cursor:pointer;font:inherit}
+.sv-h .nm{grid-column:1 / 8;font-family:var(--ff-d);font-weight:300;font-size:clamp(28px,2.6vw,46px);line-height:1.05;letter-spacing:-.02em}
 .sv-h .im{grid-column:9 / 12;justify-self:end;width:clamp(84px,8vw,140px);aspect-ratio:4 / 3;border-radius:calc(var(--r) * .6);overflow:hidden;opacity:.9;transition:opacity .5s var(--e-out),transform .8s var(--e-out)}
 .sv-h .im img{width:100%;height:100%;object-fit:cover}
 .sv-h:hover .im{opacity:1;transform:scale(1.04)}
-.sv-h .pl{grid-column:12 / 13;justify-self:end;width:48px;height:48px;border-radius:50%;border:1px solid var(--hair);display:grid;place-items:center;transition:background-color .4s var(--e-out),border-color .4s var(--e-out)}
+.sv-h .pl{grid-column:12 / 13;justify-self:end;width:44px;height:44px;border-radius:50%;border:1px solid var(--hair);display:grid;place-items:center;transition:background-color .4s var(--e-out),border-color .4s var(--e-out)}
 .sv-h .pl i{position:relative;width:16px;height:16px}
 .sv-h .pl i::before,.sv-h .pl i::after{content:"";position:absolute;inset:7.5px 0 auto;height:1px;background:currentColor;transition:transform .5s var(--e-out)}
 .sv-h .pl i::after{transform:rotate(90deg)}
@@ -920,12 +920,12 @@ form .btn{justify-self:start;margin-top:20px}
 .sv-b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .7s var(--e-out)}
 .sv>li.open .sv-b{grid-template-rows:1fr}
 .sv-b>div{overflow:hidden}
-.sv-in{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gut);padding:0 0 clamp(36px,3.6vw,64px);opacity:0;transform:translateY(10px);transition:opacity .5s var(--e-out),transform .7s var(--e-out)}
+.sv-in{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gut);padding:0 0 clamp(18px,1.8vw,30px);opacity:0;transform:translateY(10px);transition:opacity .5s var(--e-out),transform .7s var(--e-out)}
 .sv>li.open .sv-in{opacity:1;transform:none;transition-delay:.12s}
 .sv-in .d{grid-column:1 / 6;color:var(--mute);font-size:var(--f-lead);line-height:1.6;max-width:30em}
 .sv-in ul{grid-column:6 / 13;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:var(--gut)}
-.sv-in ul li{display:flex;align-items:center;min-height:60px;border-top:1px solid var(--hair);font-family:var(--ff-d);font-weight:400;font-size:clamp(18px,1.5vw,24px);color:var(--navy)}
-.svs .cta{grid-column:1 / -1;margin-top:clamp(48px,5vw,90px)}
+.sv-in ul li{display:flex;align-items:center;min-height:46px;border-top:1px solid var(--hair);font-family:var(--ff-d);font-weight:400;font-size:clamp(17px,1.3vw,21px);color:var(--navy)}
+.svs .cta{grid-column:1 / -1;margin-top:clamp(24px,2.4vw,40px)}
 @media (max-width:900px){
   .svp h1,.svp .lead,.svp .txt{grid-column:1 / -1}
   .sv-h{grid-template-columns:1fr auto;column-gap:16px}
@@ -949,6 +949,7 @@ form .btn{justify-self:start;margin-top:20px}
       <a href="team.html">אודות</a>
       <a href="services.html">שירותים</a>
       <a class="dd" href="index.html#projects" aria-expanded="false" aria-controls="mega">פרויקטים<svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>
+      <a href="credits.html">שותפים</a>
       <a href="index.html#process">תהליך</a>
       <a href="index.html#faq">שאלות</a>
     </nav>
@@ -973,9 +974,10 @@ form .btn{justify-self:start;margin-top:20px}
     <a href="team.html" style="--i:0">אודות</a>
     <a href="services.html" style="--i:1">שירותים</a>
     <a href="index.html#projects" style="--i:2">פרויקטים</a>
-    <a href="index.html#process" style="--i:3">תהליך</a>
-    <a href="index.html#faq" style="--i:4">שאלות</a>
-    <a class="sig" href="https://www.instagram.com/meirsharfbuild" target="_blank" rel="noopener" style="--i:5">אינסטגרם</a>
+    <a href="credits.html" style="--i:3">שותפים</a>
+    <a href="index.html#process" style="--i:4">תהליך</a>
+    <a href="index.html#faq" style="--i:5">שאלות</a>
+    <a class="sig" href="https://www.instagram.com/meirsharfbuild" target="_blank" rel="noopener" style="--i:6">אינסטגרם</a>
   </nav>
   <div class="tiles">
     <a class="tile" href="p-tel-aviv.html"><img src="hd/t6.jpg" alt="" loading="lazy" sizes="(max-width:900px) 62vw, 30vw"><span class="t"><span><h3>שיפוץ קומפלט לדירה</h3><small>תל אביב</small></span></span></a>
@@ -1010,6 +1012,7 @@ form .btn{justify-self:start;margin-top:20px}
       <a href="team.html">אודות</a>
       <a href="services.html">שירותים</a>
       <a href="index.html#projects">פרויקטים</a>
+      <a href="credits.html">שותפים</a>
       <a href="index.html#process">תהליך</a>
       <a href="index.html#faq">שאלות</a>
       <a class="fig" href="https://www.instagram.com/meirsharfbuild" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/></svg><span>אינסטגרם</span></a>
