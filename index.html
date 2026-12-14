@@ -874,14 +874,14 @@ form .btn{justify-self:start;margin-top:20px}
       <ul class="svc-list" id="svc-list">
         <li class="on" style="--i:0"><figure><img src="hd/s2.jpg" alt="חדר רחצה בשלב הפירוק" loading="lazy"></figure><h3><button class="svc-b" type="button" aria-expanded="true" aria-controls="sd1">שיפוצים</button></h3><div class="d" id="sd1"><div><p>שיפוצים מלאים וחלקיים של בתים ודירות, שינוי חלוקת חללים ושיפוץ חדרי רחצה.</p></div></div></li>
         <li style="--i:1"><figure><img src="hd/be/u3.jpg" alt="חדר רחצה גמור בחיפוי ורוד ותכלת" loading="lazy"></figure><h3><button class="svc-b" type="button" aria-expanded="false" aria-controls="sd2">גמר ומעטפת מלאה</button></h3><div class="d" id="sd2"><div><p>מרכזים את העבודות ובעלי המקצוע הנדרשים לפרויקט מתשתיות ועד לפרטי הגמר.</p></div></div></li>
-        <li style="--i:2"><figure><img src="hd/be/u2.jpg" alt="מטבח עם משטח וקיר שיש" loading="lazy"></figure><h3><button class="svc-b" type="button" aria-expanded="false" aria-controls="sd0">בנייה</button></h3><div class="d" id="sd0"><div><p>תוספות והרחבות במבנים קיימים, כולל תוספת קומה, כחלק מהתאמת הבית לצרכים שלכם.</p></div></div></li>
+        <li style="--i:2"><figure><img src="hd/s-build.jpg" alt="קיר בלוקים בשלב הבנייה" loading="lazy"></figure><h3><button class="svc-b" type="button" aria-expanded="false" aria-controls="sd0">בנייה</button></h3><div class="d" id="sd0"><div><p>תוספות והרחבות במבנים קיימים, כולל תוספת קומה, כחלק מהתאמת הבית לצרכים שלכם.</p></div></div></li>
       </ul>
       <a class="tlink svc-more" href="services.html"><span>לכל השירותים</span></a>
     </div>
     <div class="svc-m" aria-hidden="true" data-fd>
       <div class="ly on"><img src="hd/s2.jpg" alt="" loading="lazy"></div>
       <div class="ly"><img src="hd/be/u3.jpg" alt="" loading="lazy"></div>
-      <div class="ly"><img src="hd/be/u2.jpg" alt="" loading="lazy"></div>
+      <div class="ly"><img src="hd/s-build.jpg" alt="" loading="lazy"></div>
     </div>
   </div>
   <div class="wrap one">
@@ -898,7 +898,6 @@ form .btn{justify-self:start;margin-top:20px}
   <div class="wrap grid">
     <div class="bfa-in" data-fd>
       <div id="cmp" class="cmp-frame"></div>
-      <p class="tag">המחשה רעיונית</p>
     </div>
   </div>
 </section>
@@ -1126,7 +1125,7 @@ document.addEventListener('visibilitychange', () => { if (document.hidden) clear
 cap(0); if (RM) setPause(true);
 
 /* before / after: Bencho's Image compare, the enhanced live-site aerials */
-ImageCompare($('#cmp'), { before:'img/cmp-before.jpg', after:'img/cmp-after.jpg', beforeAlt:'הבית והחצר לפני השיפוץ', afterAlt:'הבית והגן מתחדשים', tags:['לפני','אחרי'] });
+ImageCompare($('#cmp'), { before:'img/cmp-before.jpg', after:'img/cmp-after.jpg', beforeAlt:'החלל במהלך השיפוץ', afterAlt:'החלל לאחר השיפוץ', tags:['לפני','אחרי'] });
 
 /* the house: the logo's silhouette opens to full bleed, then the rooms follow one another, from the work on site to the finish */
 const house = $("#house"), frame = $('.frame', house), himgs = $$('img', frame);

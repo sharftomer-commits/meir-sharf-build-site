@@ -825,6 +825,8 @@ form .btn{justify-self:start;margin-top:20px}
 .crp{padding:calc(var(--hh,96px) + clamp(56px,7vw,130px)) 0 var(--sp)}
 .crp .wrap{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gut)}
 .crp h1{grid-column:1 / 8;font-weight:400;font-size:clamp(44px,5vw,96px);line-height:1;letter-spacing:-.02em}
+.crp .cr-in p+p{margin-top:.8em}
+.crp .cr-in .hi{color:var(--navy);font-family:var(--ff-d);font-weight:400}
 .crp .lead{grid-column:1 / 8;margin-top:clamp(20px,2vw,32px);max-width:34em;color:var(--mute);font-size:var(--f-lead);line-height:1.55}
 .crp ul{grid-column:1 / -1;list-style:none;margin:clamp(48px,5vw,90px) 0 0;padding:0}
 .crp li{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gut);row-gap:6px;align-items:baseline;padding:clamp(22px,2vw,32px) 0;border-top:1px solid var(--hair)}
@@ -974,12 +976,20 @@ form .btn{justify-self:start;margin-top:20px}
 .fqp aside .note{margin-top:20px}
 .fqp .qa details::before,.fqp .qa details:last-child::after{transform:none !important}
 .cns{padding:0 0 var(--sp)}
+.cns .grid{align-items:start}
+.cns-q{grid-column:1 / 5;position:sticky;top:130px}
+.cns-qa{grid-column:6 / 13}
+.cns .cns-qa details::before,.cns .cns-qa details:last-child::after{transform:none !important}
+.cns .op{margin-top:clamp(18px,1.8vw,28px);font-size:var(--f-lead);line-height:1.6;color:var(--mute)}
+.cns .bt{display:flex;flex-wrap:wrap;gap:12px 14px;margin-top:clamp(22px,2.2vw,36px)}
+.btn.wab.dk{--fg:var(--navy);box-shadow:inset 0 0 0 1px var(--hair)}
+.btn.wab.dk:hover{--bg:var(--stone)}
 .cns .in-b{grid-column:1 / -1;display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gut);row-gap:24px;padding:clamp(48px,5vw,90px) clamp(24px,4vw,72px);border-radius:calc(var(--r) * 2);background:var(--navy);color:var(--off)}
 .cns h2{grid-column:1 / 6;font-weight:300;font-size:var(--f-h2);line-height:1.1}
 .cns .tx{grid-column:7 / 13}
 .cns .tx p{font-size:var(--f-lead);line-height:1.6;color:var(--mute-d,#c9ccd1)}
 .cns .bt{display:flex;flex-wrap:wrap;gap:12px 18px;margin-top:clamp(24px,2.4vw,40px)}
-@media (max-width:900px){.fqp .qa{grid-column:1 / -1}.fqp aside{position:static;grid-column:1 / -1;margin-bottom:24px}.cns h2,.cns .tx{grid-column:1 / -1}}
+@media (max-width:900px){.cns-q{position:static;grid-column:1 / -1;margin-bottom:12px}.cns-qa{grid-column:1 / -1 !important}.fqp .qa{grid-column:1 / -1}.fqp aside{position:static;grid-column:1 / -1;margin-bottom:24px}.cns h2,.cns .tx{grid-column:1 / -1}}
 
 </style>
 </head>
@@ -1054,13 +1064,11 @@ form .btn{justify-self:start;margin-top:20px}
 </section>
 <section class="cns" id="consulting" aria-labelledby="cnh">
   <div class="wrap grid">
-    <div class="in-b" data-fd>
-      <h2 id="cnh">ייעוץ כללי</h2>
-      <div class="tx">
-        <p>שאלה שלא מופיעה כאן? נשמח לייעץ, גם לפני שיש תוכניות.</p>
-        <div class="bt"><a class="btn light" href="index.html#contact"><span>בואו נדבר על הפרויקט שלכם</span><span class="c"><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></span></a><a class="btn wab" href="https://wa.me/972542885044?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%93%D7%A8%D7%9A%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%93%D7%91%D7%A8%20%D7%A2%D7%9C%20%D7%94%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98%20%D7%A9%D7%9C%D7%99." target="_blank" rel="noopener"><span>לוואטסאפ ישיר</span><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41Z"/></svg></span></a></div>
-      </div>
+    <div class="cns-q"><h2 class="h2" id="cnh" data-ln>ייעוץ כללי</h2>
+      <p class="op" data-fd>יש לכם/ן שאלה לפני שיפוץ? מתלבטים/ות אם הפרויקט שלכם/ן אפשרי, כמה זמן הוא ייקח או מאיפה מתחילים? כתבו לנו או התקשרו, ונשמח לייעץ בלי התחייבות.</p>
+      <div class="bt" data-fd><a class="btn" href="index.html#contact"><span>בואו נדבר על הפרויקט שלכם</span><span class="c"><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></span></a><a class="btn wab dk" href="https://wa.me/972542885044?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%93%D7%A8%D7%9A%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%93%D7%91%D7%A8%20%D7%A2%D7%9C%20%D7%94%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98%20%D7%A9%D7%9C%D7%99." target="_blank" rel="noopener"><span>לוואטסאפ ישיר</span><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41Z"/></svg></span></a></div>
     </div>
+    <div class="qa cns-qa"><details name="cns" data-fd style="--d:0"><summary>מה אני צריך/ה לדאוג לו בשיפוץ חדר רחצה?<i aria-hidden="true"></i></summary><p class="a">את הכלים הסניטריים, הברזים, הקרמיקה והאביזרים בוחר הלקוח, וכדאי להתחיל לבחור עוד לפני שהעבודה מתחילה. יש מגוון גדול מאוד של סוגים, גדלים, גימורים ומחירים, וחלק מהמוצרים מגיעים בהזמנה מיוחדת שלוקחת זמן. כשהכל נבחר מראש, אפשר לתכנן נכון את נקודות המים והחשמל והעבודה מתקדמת בלי עיכובים. נשמח לכוון אתכם/ן לספקים שאנחנו עובדים איתם.</p></details><details name="cns" data-fd style="--d:90"><summary>מה צריך להכין לפני שמתחילים שיפוץ דירה?<i aria-hidden="true"></i></summary><p class="a">כדאי להגיע עם תוכנית או רעיון ברור, ולהחליט מראש על החומרים העיקריים: ריצוף, חיפויים, מטבח, דלתות וגופי תאורה. חשוב גם לפנות את הדירה או את החדרים שבעבודה, ולבדוק מול ועד הבית אם יש שעות עבודה או כללים לשימוש במעלית ובחדר המדרגות.</p></details><details name="cns" data-fd style="--d:180"><summary>מה הלקוח בוחר ומה הקבלן מספק?<i aria-hidden="true"></i></summary><p class="a">בדרך כלל אנחנו אחראים על החומרים של העבודה עצמה, כמו צנרת, חשמל, גבס, טיח וצבע. מה שנראה בסוף, כמו קרמיקה, כלים סניטריים, מטבח, דלתות ותאורה, הלקוח בוחר. בהצעת המחיר מפורט בדיוק מה כלול ומה לא.</p></details><details name="cns" data-fd style="--d:270"><summary>למה כדאי לתכנן את החשמל מראש?<i aria-hidden="true"></i></summary><p class="a">כל שקע, מתג ונקודת תאורה צריכים להיות במקום מתוכנן לפני שסוגרים קירות ותקרות. שינוי אחרי שהקירות גמורים פירושו פתיחה, תיקון וצבע מחדש. כדאי לחשוב כבר בשלב התכנון איפה יעמדו הרהיטים והמכשירים.</p></details><details name="cns" data-fd style="--d:360"><summary>איך בוחרים ריצוף?<i aria-hidden="true"></i></summary><p class="a">יש הבדלים גדולים בין סוגי אריחים בגודל, בעובי, בגימור ובמחיר. חשוב לדעת שהבחירה משפיעה גם על המחיר של עבודות הריצוף והחיפוי, כי כל סוג אריח דורש חומרים אחרים והכנות אחרות. אריחים גדולים נותנים מראה נקי, אבל דורשים יישור מדויק יותר של הרצפה. במקלחת ובמרפסת כדאי לבחור אריח מחוספס יותר, שמונע החלקה. מומלץ להזמין כ-10% יותר מהשטח בשביל חיתוכים ופחת.</p></details><details name="cns" data-fd style="--d:450"><summary>מה צריך לבדוק לפני תוספת בנייה?<i aria-hidden="true"></i></summary><p class="a">אנחנו תמיד ממליצים להתחיל בייעוץ אדריכלי, ואפשר לפנות לאחד/ת מ<a class="ul" href="credits.html">השותפים שלנו</a> בתחום. האדריכל/ית יבדוק/תבדוק מול הוועדה המקומית מה מותר לבנות במגרש או בבניין, ויטפל/תטפל בהיתר לפני שמתחילים. כדאי גם לבדוק את מצב השלד הקיים, ובבניין משותף לקבל הסכמה של השכנים לפי מה שהחוק דורש.</p></details><details name="cns" data-fd style="--d:540"><summary>איך משווים בין הצעות מחיר?<i aria-hidden="true"></i></summary><p class="a">הדרך הטובה ביותר היא לבקש מכל קבלן הצעה על בסיס כתב כמויות שמכין המתכנן/ת. כך כולם מתמחרים בדיוק את אותה עבודה, ואפשר באמת להשוות תפוחים לתפוחים. כדאי לבדוק גם את לוח הזמנים ואת סדר התשלומים, ולזכור שהצעה זולה שלא כוללת חלק מהעבודה יכולה להתייקר בהמשך.</p></details></div>
   </div>
 </section>
 
