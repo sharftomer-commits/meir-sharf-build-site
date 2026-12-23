@@ -272,12 +272,12 @@ a.pm:hover img{transform:scale(1.03)}
 .pt .contacts a{min-height:40px;display:inline-flex;align-items:center}
 .pt .pt-ph{display:none}
 .pts-media{grid-column:8 / 13;position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center;justify-content:center}
-.pm-frame{position:relative;width:min(100%,500px);aspect-ratio:4/5;max-height:74vh;border-radius:var(--r);overflow:hidden;background:var(--stone)}
+.pm-frame{position:relative;width:min(100%,600px);aspect-ratio:4/3;max-height:74vh;border-radius:var(--r);overflow:hidden;background:var(--stone)}
 .pm{position:absolute;inset:0;clip-path:inset(100% 0 0 0);transition:clip-path 1.2s var(--e-io)}
 .pm img{width:100%;height:100%;object-fit:cover;transform:scale(1.14);transition:transform 1.8s var(--e-out)}
 .pm.on{clip-path:inset(0);z-index:2}.pm.on img{transform:none}
 .pm.was{clip-path:inset(0);z-index:1}.pm.was img{transform:none}
-.pm:first-child img{object-position:50% 50%}
+.pm img{object-position:50% 12%}.pm:first-child img{object-position:50% 30%}
 .pm-n{position:absolute;inset:auto auto 16px 18px;z-index:3;color:var(--off);font-size:var(--f-label);font-weight:500;letter-spacing:.06em;text-shadow:0 1px 10px rgba(27,40,56,.4)}
 
 /* SERVICES — hover a title and it opens: it grows, its line reads, and the photograph beside it changes */
@@ -643,7 +643,7 @@ form .btn{justify-self:start;margin-top:20px}
   .pts-list{padding-inline-start:22px}
   .pts-line{inset-block:0}
   .pt{min-height:0;opacity:1;padding:34px 0}
-  .pt .pt-ph{display:block;width:min(78%,360px);aspect-ratio:4/5;margin-bottom:22px}
+  .pt .pt-ph{display:block;width:min(78%,360px);aspect-ratio:4/5;margin-bottom:22px}.pt:first-of-type .pt-ph{width:100%;max-width:520px;aspect-ratio:3/2}
   .pt:first-of-type .pt-ph{width:100%;aspect-ratio:4/3}
   .pts-media{display:none}
   .svc-list .svc-b{opacity:1;transform:none;cursor:default}
@@ -714,7 +714,7 @@ form .btn{justify-self:start;margin-top:20px}
   .hst .frame,.hst .frame .zoom{display:contents}
   .hst .frame img,.hst .frame img+img{position:static;opacity:1 !important;transform:none !important;aspect-ratio:3/2;border-radius:var(--r)}
   .pt{opacity:1;min-height:0;padding:40px 0}
-  .pt .pt-ph{display:block;width:min(100%,380px);aspect-ratio:4/5;margin-bottom:22px}
+  .pt .pt-ph{display:block;width:min(100%,380px);aspect-ratio:4/5;margin-bottom:22px}.pt:first-of-type .pt-ph{width:100%;max-width:520px;aspect-ratio:3/2}
   .pts-media{display:none}.pts-list{grid-column:1 / -1}
   .hst .frame img{display:none}.hst .frame img:last-child{display:block;visibility:visible;grid-column:1 / -1;aspect-ratio:16/9}
   .js .rail .pj,.js .duo .vl{opacity:1 !important;transform:none !important}
@@ -847,7 +847,7 @@ form .btn{justify-self:start;margin-top:20px}
     <div class="pts" id="pts">
       <div class="pts-list">
         <i class="pts-line" aria-hidden="true"><b></b></i>
-        <article class="pt on" data-fd><figure class="pt-ph frame-i"><img src="hd/team.jpg" alt="מאיר, בר ותומר בעבודה" loading="lazy"></figure>
+        <article class="pt on" data-fd><figure class="pt-ph frame-i"><img src="hd/team-home.jpg" alt="מאיר, בר ותומר שרף" loading="lazy"></figure>
           <div class="prose">
             <p>בר ותומר גדלו לתוך העסק, עבדו בו בחופשות כבר כילדים, ולאחר השירות הצבאי השתלבו בו בהדרגה.</p>
             <p>היום אנחנו עובדים יחד ומשלבים ניסיון מהשטח עם ידע מקצועי: בר הוא הנדסאי בניין וקונסטרוקטור, ותומר סטודנט לאדריכלות ועיצוב פנים.</p>
@@ -861,7 +861,7 @@ form .btn{justify-self:start;margin-top:20px}
         <article class="pt" data-fd><figure class="pt-ph frame-i"><a href="team-tomer.html" tabindex="-1"><img src="hd/tomer.jpg" alt="תומר שרף" loading="lazy"></a></figure><h3><a class="ul" href="team-tomer.html">תומר שרף</a></h3><div class="contacts"><a class="ul ltr" href="tel:+972542885044">054-288-5044</a><a class="ul" href="mailto:sharftomer@gmail.com">sharftomer@gmail.com</a></div></article>
       </div>
       <div class="pts-media" aria-hidden="true">
-        <div class="pm-frame"><div class="pm on"><img src="hd/team.jpg" alt="" loading="lazy"></div><a class="pm" href="team-meir.html" tabindex="-1"><img src="hd/meir.jpg" alt="" loading="lazy"></a><a class="pm" href="team-bar.html" tabindex="-1"><img src="hd/bar.jpg" alt="" loading="lazy"></a><a class="pm" href="team-tomer.html" tabindex="-1"><img src="hd/tomer.jpg" alt="" loading="lazy"></a></div>
+        <div class="pm-frame"><div class="pm on"><img src="hd/team-home.jpg" alt="" loading="lazy"></div><a class="pm" href="team-meir.html" tabindex="-1"><img src="hd/meir.jpg" alt="" loading="lazy"></a><a class="pm" href="team-bar.html" tabindex="-1"><img src="hd/bar.jpg" alt="" loading="lazy"></a><a class="pm" href="team-tomer.html" tabindex="-1"><img src="hd/tomer.jpg" alt="" loading="lazy"></a></div>
       </div>
     </div>
   </div>
