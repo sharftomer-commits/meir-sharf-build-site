@@ -869,16 +869,15 @@ form .btn{justify-self:start;margin-top:20px}
 .ptn-tips p{margin-top:12px;max-width:26em;color:var(--mute);font-size:var(--f-lead);line-height:1.55}
 .ptn-det{padding:var(--sp) 0}
 .ptn-det h2{grid-column:1 / -1;margin-bottom:clamp(32px,3.6vw,64px)}
-.ptn-det figure{margin:0;border-radius:var(--r);overflow:hidden;position:relative}
-.ptn-det .photo{grid-column:1 / 8;grid-row:2 / 4;aspect-ratio:5 / 6;max-height:820px;width:100%}
-.ptn-det .photo img{width:100%;height:100%;object-fit:cover}
-.ptn-det .photo figcaption{position:absolute;inset-block-end:14px;inset-inline-start:14px;padding:7px 14px;border-radius:999px;background:var(--off);color:var(--navy);font-size:14px}
-.ptn-det .draw{grid-column:8 / 13;grid-row:2;align-self:start;aspect-ratio:4 / 3;background:var(--off);color:var(--navy)}
-.ptn-det .draw img,.ptn-det .draw svg{display:block;width:100%;height:100%;object-fit:contain}
-.ptn-det .draw .em{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--ff-d);font-size:var(--f-h3);font-weight:300;color:var(--steel)}
-.ptn-det .tx{grid-column:8 / 13;grid-row:3;align-self:end;padding-top:32px}
-.ptn-det h3{font-weight:300;font-size:clamp(26px,2.3vw,42px);line-height:1.15}
-.ptn-det .tx p{margin-top:14px;max-width:30em;color:var(--mute-d);font-size:var(--f-lead);line-height:1.6}
+.ptn-det figure{margin:0;border-radius:var(--r);overflow:hidden}
+.ptn-det img{display:block;width:100%;height:100%;object-fit:cover}
+.ptn-det .photo{grid-column:1 / 5;grid-row:2;position:relative}
+.ptn-det .photo img{position:absolute;inset:0}
+.ptn-det .draw{grid-column:5 / 13;grid-row:2;aspect-ratio:1600 / 1066;background:var(--off)}
+.ptn-det .tx{grid-column:1 / -1;grid-row:3;display:grid;grid-template-columns:subgrid;margin-top:clamp(36px,3.6vw,64px)}
+.ptn-det h3{grid-column:1 / 6;font-weight:300;font-size:clamp(26px,2.3vw,42px);line-height:1.2;text-wrap:balance}
+.ptn-det .bd{grid-column:7 / 13;color:var(--mute-d);font-size:var(--f-lead);line-height:1.6}
+.ptn-det .bd p+p{margin-top:.9em}
 .ptn-lrn{padding:var(--sp) 0}
 .ptn-lrn h2{grid-column:1 / 5;align-self:start;position:sticky;top:120px}
 .ptn-lrn ul{grid-column:6 / 13;list-style:none;margin:0;padding:0}
@@ -894,7 +893,11 @@ form .btn{justify-self:start;margin-top:20px}
   .ptn-tips h2{margin-bottom:4px}
   .ptn-det .photo,.ptn-det .draw,.ptn-det .tx{grid-column:1 / -1;grid-row:auto}
   .ptn-det .photo{aspect-ratio:4 / 5}
-  .ptn-det .draw{margin-top:16px}
+  .ptn-det .tx{display:block;margin-top:28px}
+  .ptn-det .bd{margin-top:18px}
+  /* the drawing keeps a readable size and pans sideways, starting at the main section on the right */
+  .ptn-det .draw{margin-top:32px;aspect-ratio:auto;overflow-x:auto;overscroll-behavior-x:contain}
+  .ptn-det .draw img{width:780px;max-width:none;height:auto}
   .ptn-lrn h2{position:static;grid-column:1 / -1;margin-bottom:32px}
   .ptn-lrn ul{grid-column:1 / -1}
   .ptn-cta .in{flex-direction:column;align-items:flex-start;padding:32px 24px}
@@ -967,15 +970,15 @@ form .btn{justify-self:start;margin-top:20px}
 <section class="ptn ptn-tips" id="tips" aria-labelledby="ptt">
   <div class="wrap"><div class="set">
     <h2 class="h2" id="ptt" data-ln>טיפים מהקבלן</h2>
-    <ul><li data-fd style="--d:90"><h3>כותרת הטיפ</h3><p>כאן ייכנס הטיפ של תומר, בשתי שורות קצרות. זה טקסט זמני שמראה את האורך.</p></li><li data-fd style="--d:180"><h3>כותרת הטיפ</h3><p>כאן ייכנס הטיפ של תומר, בשתי שורות קצרות. זה טקסט זמני שמראה את האורך.</p></li><li data-fd style="--d:0"><h3>כותרת הטיפ</h3><p>כאן ייכנס הטיפ של תומר, בשתי שורות קצרות. זה טקסט זמני שמראה את האורך.</p></li><li data-fd style="--d:90"><h3>כותרת הטיפ</h3><p>כאן ייכנס הטיפ של תומר, בשתי שורות קצרות. זה טקסט זמני שמראה את האורך.</p></li><li data-fd style="--d:180"><h3>כותרת הטיפ</h3><p>כאן ייכנס הטיפ של תומר, בשתי שורות קצרות. זה טקסט זמני שמראה את האורך.</p></li></ul>
+    <ul><li data-fd style="--d:90"><h3>אור ששוטף קיר</h3><p>כשאתם מתכננים נקודת מאור קירית, שהאור שלה שוטף את הקיר, חשוב לשים דגש על גימור הקיר עצמו. תאורה כזאת מבליטה כל פגם וכל גל, גם כאלה שלא רואים באור רגיל. ההמלצה שלנו במקרה כזה היא תמיד להחליק את הקיר בשפכטל אמריקאי, גם אם רק נקודתית, באזור שבו האור נופל.</p></li><li data-fd style="--d:180"><h3>הורדת קיר</h3><p>כשמורידים קיר, חשוב לקחת בחשבון את התשתיות שעוברות בו. אי אפשר תמיד לדעת מראש מה יתגלה, אבל צריך להיות מוכנים לכך שתהיה השפעה גם על נקודות סמוכות, כמו שקעים ותאורה בסביבה.</p></li><li data-fd style="--d:0"><h3>תעלת ניקוז</h3><p>תעלת ניקוז היא הבחירה האסתטית ביותר, ואנחנו מסכימים עם זה. אבל לפעמים המילוי מתחת לריצוף הקיים לא מספיק כדי ליצור שיפועים מספקים. ולכן אנחנו ממליצים תמיד לקחת בחשבון אופציה נוספת, של קופסת ניקוז מעוצבת יותר, או פשוט הסטנדרטית.</p></li><li data-fd style="--d:90"><h3>העברת ארון חשמל</h3><p>כשמעבירים את ארון החשמל למקום אחר, צריך לקחת בחשבון שכל נקודות החשמל הקיימות בבית מתבטלות, כי הקווים משתנים. אפשר תמיד לייצר נקודה חדשה באותו מיקום, אבל לא ניתן להשתמש בנקודה הישנה.</p></li><li data-fd style="--d:180"><h3>מיקום האסלה</h3><p>כשמתכננים מחדש את מיקום האסלה, חשוב שהיא תישאר קרובה לקולטן, כי הביוב שלה צריך להגיע אליו בשיפוע תקני. אם בכל זאת רוצים להרחיק אותה, אפשר להעביר את קו הביוב לאורך הקיר ולחפות אותו בגבס או בנגרות. רק צריך לקחת בחשבון שבגלל השיפוע, החיפוי יעלה ככל שמתרחקים מהקולטן. וחשוב לזכור, בביוב של אסלה אין פניות של 90 מעלות. כל שינוי כיוון נעשה בזוויות מתונות יותר, וזה משפיע על המסלול ועל המקום שהחיפוי תופס.</p></li></ul>
   </div></div>
 </section>
 <section class="ptn ptn-det" id="detail" data-dark aria-labelledby="ptd">
   <div class="wrap">
     <h2 class="h2" id="ptd" data-ln>פרט החודש</h2>
-    <figure class="photo" data-rv><img src="hd/be/u3.jpg" alt="חדר רחצה גמור בחיפוי ורוד ותכלת" loading="lazy" decoding="async"><figcaption>תמונה זמנית</figcaption></figure>
-    <figure class="draw" data-fd style="--d:120"><svg viewBox="0 0 400 300" aria-hidden="true"><defs><pattern id="pgr" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#1B2838" stroke-opacity=".09"/></pattern></defs><rect width="400" height="300" fill="url(#pgr)"/></svg><span class="em">כאן ייכנס השרטוט</span></figure>
-    <div class="tx" data-fd style="--d:200"><h3>שם הפרט</h3><p>כאן ייכנס הסבר קצר על הפרט: מה רואים בתמונה, ומה השרטוט מראה. זה טקסט זמני.</p></div>
+    <figure class="photo" data-rv><img src="hd/detail-gerung.jpg" alt="נישה בחיפוי קרמיקה מעוטרת, עם פינות חיצוניות בגרונג, בזמן העבודה" loading="lazy" decoding="async"></figure>
+    <div class="tx" data-fd style="--d:120"><h3>גרונג בפינות הקרמיקה: למה חיתוך אחד משנה את כל המראה?</h3><div class="bd"><p>בפינות חיצוניות של חיפוי קרמיקה, כמו בנישה, אנחנו נוהגים לבצע גרונג, אלא אם כן נדרש אחרת.</p><p>לכל מי ששואל מה זה המילה המוזרה הזאת אז במשפט אחד:<br>בגרונג חותכים את הקצה של שני האריחים בזווית של 45 מעלות, כך שהם נפגשים בקו אחד, חד ונקי. ככה לא רואים את עובי האריח, והדוגמה ממשיכה ברצף מסביב לפינה.</p><p>האופציה החלופית היא פס סגירה, פרופיל דק שמותקן בפינה בין שני האריחים. הפס מכסה את קצוות האריחים, אבל נשאר קו גלוי לאורך הפינה.</p><p>ההמלצה שלנו היא תמיד לעשות גרונג, כי מקבלים מראה יוקרתי יותר בתוספת עלות מינימלית.</p></div></div>
+    <figure class="draw" data-fd style="--d:120" tabindex="0"><img src="hd/detail-gerung-drawing.jpg" alt="שרטוט פרט גרונג בחיפוי קרמיקה: חתך אופקי של פינה חיצונית שבה שני אריחים נפגשים בזווית של 45 מעלות, מבט על הפינה, והחלופה עם פס סגירה" loading="lazy" decoding="async"></figure>
   </div>
 </section>
 <section class="ptn ptn-lrn" id="learned" aria-labelledby="ptl">
