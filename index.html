@@ -997,9 +997,9 @@ form .btn{justify-self:start;margin-top:20px}
     </div>
     <form id="form" novalidate data-fd style="--d:200">
       <div class="ct-wa"><a class="btn wab" href="https://wa.me/972542885044?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%93%D7%A8%D7%9A%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%93%D7%91%D7%A8%20%D7%A2%D7%9C%20%D7%94%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98%20%D7%A9%D7%9C%D7%99." target="_blank" rel="noopener"><span>לוואטסאפ ישיר</span><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41Z"/></svg></span></a></div>
-      <div class="f"><label for="f-name">שם *</label><input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name"><span class="err" id="e-name" aria-live="polite"></span></div>
-      <div class="f"><label for="f-phone">טלפון *</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="e-phone" dir="ltr" style="text-align:right"><span class="err" id="e-phone" aria-live="polite"></span></div>
-      <div class="f"><label for="f-msg">תיאור הפנייה</label><textarea id="f-msg" name="message"></textarea><span class="err"></span></div>
+      <div class="f"><label for="f-name">שם *</label><input id="f-name" name="name" maxlength="100" autocomplete="name" required aria-describedby="e-name"><span class="err" id="e-name" aria-live="polite"></span></div>
+      <div class="f"><label for="f-phone">טלפון *</label><input id="f-phone" name="phone" maxlength="25" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="e-phone" dir="ltr" style="text-align:right"><span class="err" id="e-phone" aria-live="polite"></span></div>
+      <div class="f"><label for="f-msg">תיאור הפנייה</label><textarea id="f-msg" name="message" maxlength="4000"></textarea><span class="err"></span></div>
       <div class="hp" aria-hidden="true"><input name="company" tabindex="-1" autocomplete="off"></div>
       <button class="btn light" type="submit"><span>שליחת פנייה</span><span class="c"><svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></span></button>
       <p id="f-note" role="status"></p>
@@ -1204,13 +1204,28 @@ if (lenis) lenis.on('scroll', () => { cancelAnimationFrame(raf); raf = 0; frameF
 let rt; addEventListener('resize', () => { req(); drawRail(); clearTimeout(rt); rt = setTimeout(relines, 150); });
 frameFn(); drawRail();
 
-/* form: the live site posts to its own back end; this preview validates and stops there */
-const form = $('#form'), note = $('#f-note');
-form.addEventListener('submit', e => { e.preventDefault(); let ok = true;
-  [['f-name','e-name','נא למלא שם'],['f-phone','e-phone','נא למלא מספר טלפון']].forEach(([f, er, msg]) => {
-    const el = $('#' + f), bad = f === 'f-phone' ? !/^[\d\s+\-()]{9,}$/.test(el.value.trim()) : !el.value.trim();
-    el.setAttribute('aria-invalid', bad); $('#' + er).textContent = bad ? msg : ''; if (bad && ok) { el.focus(); ok = false; } });
-  note.textContent = ok ? 'זו תצוגה מקדימה: באתר החי הפנייה תישלח כרגיל.' : ''; });
+/* form: posts to the endpoint in Tomer's Lovable project, which saves the lead and emails it through Resend.
+   No key lives here. If the endpoint ever moves, change FORM_URL only. */
+const FORM_URL = 'https://meirsharfbuild.com/api/public/contact';
+const form = $('#form'), note = $('#f-note'), fBtn = $('button[type=submit]', form), fLbl = $('span', fBtn), fTxt = fLbl.textContent;
+let fId = null, fBusy = false; /* one id per message, so a retry never creates a second lead */
+form.addEventListener('input', () => { if (!fBusy) fId = null; });
+form.addEventListener('submit', async e => { e.preventDefault(); if (fBusy) return; let ok = true; note.textContent = '';
+  const v = n => form.elements[n].value.trim();
+  [['f-name','e-name','נא למלא שם', v('name').length >= 2],['f-phone','e-phone','נא למלא מספר טלפון', /^[+\d\s()\-]{9,25}$/.test(v('phone'))]].forEach(([f, er, msg, good]) => {
+    const el = $('#' + f); el.setAttribute('aria-invalid', !good); $('#' + er).textContent = good ? '' : msg; if (!good && ok) { el.focus(); ok = false; } });
+  if (!ok) return;
+  fId = fId || (crypto.randomUUID ? crypto.randomUUID() : '10000000-1000-4000-8000-100000000000'.replace(/[018]/g, c => (+c ^ crypto.getRandomValues(new Uint8Array(1))[0] & 15 >> +c / 4).toString(16)));
+  fBusy = true; fBtn.disabled = true; fLbl.textContent = 'שולחים...';
+  const ac = new AbortController(), tm = setTimeout(() => ac.abort(), 20000);
+  try {
+    const r = await fetch(FORM_URL, {method:'POST', headers:{'Content-Type':'application/json'}, signal:ac.signal,
+      body:JSON.stringify({requestId:fId, name:v('name'), phone:v('phone'), message:v('message'), company:v('company')})});
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok || !d.saved) throw new Error(r.status);
+    form.reset(); fId = null; note.textContent = 'תודה, הפנייה התקבלה. נחזור אליכם בהקדם.';
+  } catch { note.textContent = 'הפנייה לא נשלחה. אפשר לנסות שוב, או לכתוב לנו בוואטסאפ.'; }
+  clearTimeout(tm); fBusy = false; fBtn.disabled = false; fLbl.textContent = fTxt; });
 
 /* hero builds once the intro clears */
 const startHero = () => requestAnimationFrame(() => { relines(); doc.classList.add('ready'); $$('[data-ln],[data-fd],[data-rv]', hero).forEach(el => el.classList.add('in')); runBar(); schedule(); });
