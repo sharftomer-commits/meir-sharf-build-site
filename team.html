@@ -11,13 +11,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600&family=IBM+Plex+Sans+Hebrew:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-/* Sharf, directed by Carbon's grammar:
+/* Sharf design system:
    light-weight type that gets its authority from size and air, never from bold;
    photography as the stage (full-bleed hero, one frame that grows with the scroll, large project tiles);
    two grounds only, navy and off-white, with stone as the quiet in-between;
    section heads set on the leading half with a short note on the trailing edge;
    one motion vocabulary: words rise, images unmask while they settle, hover gives a slight zoom and a turning arrow.
-   Carbon's capsule becomes Sharf's own house silhouette. */
+   The frame is Sharf's own house silhouette. */
 :root{
   --navy:#1B2838;--steel:#3E5C76;--stone:#E8E2D6;--off:#F4F1EA;
   --hair:rgba(27,40,56,.16);--hair-d:rgba(244,241,234,.22);
@@ -244,7 +244,7 @@ button{font:inherit;color:inherit}
 .head .t{grid-column:1 / 7}
 .head .n{grid-column:9 / 13;padding-top:calc(var(--f-label) * 1.4 + clamp(16px,1.4vw,24px))}
 
-/* ABOUT — Carbon's "built with purpose" pattern: a centred head, then steps read beside one held photograph
+/* ABOUT — a centred head, then steps read beside one held photograph
    that changes with them; a hairline on the leading edge fills as you go */
 .about .head{display:block;text-align:center;max-width:980px;margin-inline:auto}
 .about .head .h2{margin-inline:auto}
@@ -486,7 +486,7 @@ a.pm:hover img{transform:scale(1.03)}
 .clear h4{font-family:var(--ff-d);font-weight:400;font-size:clamp(24px,2vw,34px);line-height:1.2;letter-spacing:-.01em;margin-bottom:16px}
 .clear p{color:var(--mute)}
 
-/* ARCHITECTS + AFTER HANDOVER — navy; each heading fills word by word as it is read (Carbon's statement),
+/* ARCHITECTS + AFTER HANDOVER — navy; each heading fills word by word as it is read,
    the two voices set apart by type alone: a large heading, a hairline drawn down, then the second */
 .duo{background:linear-gradient(#f4f1ea calc(var(--sp) * 1.6 * 0.000),#f0ede6 calc(var(--sp) * 1.6 * 0.083),#e4e2dd calc(var(--sp) * 1.6 * 0.167),#d2d2ce calc(var(--sp) * 1.6 * 0.250),#bcbdbc calc(var(--sp) * 1.6 * 0.333),#a2a5a7 calc(var(--sp) * 1.6 * 0.417),#888c91 calc(var(--sp) * 1.6 * 0.500),#6d747b calc(var(--sp) * 1.6 * 0.583),#535c66 calc(var(--sp) * 1.6 * 0.667),#3d4754 calc(var(--sp) * 1.6 * 0.750),#2b3745 calc(var(--sp) * 1.6 * 0.833),#1f2c3c calc(var(--sp) * 1.6 * 0.917),#1b2838 calc(var(--sp) * 1.6 * 1.000));color:var(--off);padding:calc(var(--sp) * 1.75) 0 var(--sp)}
 .dp{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gut);align-items:start}

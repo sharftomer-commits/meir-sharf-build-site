@@ -4,22 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>מאיר שרף בנייה בע״מ | בנייה, שיפוצים וגמר</title>
+<meta name="google-site-verification" content="B8VwPZSLUhtwoDEgfp0qzpT8Hq5Dv9aRMdrag3G8-94">
 <meta name="description" content="עסק משפחתי עם ניסיון רחב ואחריות אישית. מעטפת מלאה או ביצוע לפי התוכניות שלכם ואיתכם עד המפתח.">
 <meta name="theme-color" content="#1B2838">
-<meta name="claude:search" content="דף הבית של מאיר שרף בנייה בכיוון חדש לפי Carbon Custom Builders: טיפוגרפיה דקה, הירו צילומי מלא עם מעברי תמונות, מסגרת בית שגדלה בגלילה (לפני, במהלך, אחרי), רצועת עבודות, צבעי המותג ולוגו שרף, כל הטקסט של האתר החי.">
 <link rel="icon" href="logo/fav.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600&family=IBM+Plex+Sans+Hebrew:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="hd/hero.jpg" imagesrcset="hd/hero-1400.jpg 1400w, hd/hero.jpg 3000w" imagesizes="100vw">
 <style>
-/* Sharf, directed by Carbon's grammar:
+/* Sharf design system:
    light-weight type that gets its authority from size and air, never from bold;
    photography as the stage (full-bleed hero, one frame that grows with the scroll, large project tiles);
    two grounds only, navy and off-white, with stone as the quiet in-between;
    section heads set on the leading half with a short note on the trailing edge;
    one motion vocabulary: words rise, images unmask while they settle, hover gives a slight zoom and a turning arrow.
-   Carbon's capsule becomes Sharf's own house silhouette. */
+   The frame is Sharf's own house silhouette. */
 :root{
   --navy:#1B2838;--steel:#3E5C76;--stone:#E8E2D6;--off:#F4F1EA;
   --hair:rgba(27,40,56,.16);--hair-d:rgba(244,241,234,.22);
@@ -246,7 +246,7 @@ button{font:inherit;color:inherit}
 .head .t{grid-column:1 / 7}
 .head .n{grid-column:9 / 13;padding-top:calc(var(--f-label) * 1.4 + clamp(16px,1.4vw,24px))}
 
-/* ABOUT — Carbon's "built with purpose" pattern: a centred head, then steps read beside one held photograph
+/* ABOUT — a centred head, then steps read beside one held photograph
    that changes with them; a hairline on the leading edge fills as you go */
 .about .head{display:block;text-align:center;max-width:980px;margin-inline:auto}
 .about .head .h2{margin-inline:auto}
@@ -488,7 +488,7 @@ a.pm:hover img{transform:scale(1.03)}
 .clear h4{font-family:var(--ff-d);font-weight:400;font-size:clamp(24px,2vw,34px);line-height:1.2;letter-spacing:-.01em;margin-bottom:16px}
 .clear p{color:var(--mute)}
 
-/* ARCHITECTS + AFTER HANDOVER — navy; each heading fills word by word as it is read (Carbon's statement),
+/* ARCHITECTS + AFTER HANDOVER — navy; each heading fills word by word as it is read,
    the two voices set apart by type alone: a large heading, a hairline drawn down, then the second */
 .duo{background:linear-gradient(#f4f1ea calc(var(--sp) * 1.6 * 0.000),#f0ede6 calc(var(--sp) * 1.6 * 0.083),#e4e2dd calc(var(--sp) * 1.6 * 0.167),#d2d2ce calc(var(--sp) * 1.6 * 0.250),#bcbdbc calc(var(--sp) * 1.6 * 0.333),#a2a5a7 calc(var(--sp) * 1.6 * 0.417),#888c91 calc(var(--sp) * 1.6 * 0.500),#6d747b calc(var(--sp) * 1.6 * 0.583),#535c66 calc(var(--sp) * 1.6 * 0.667),#3d4754 calc(var(--sp) * 1.6 * 0.750),#2b3745 calc(var(--sp) * 1.6 * 0.833),#1f2c3c calc(var(--sp) * 1.6 * 0.917),#1b2838 calc(var(--sp) * 1.6 * 1.000));color:var(--off);padding:calc(var(--sp) * 1.75) 0 var(--sp)}
 .dp{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gut);align-items:start}
@@ -1151,7 +1151,7 @@ const drawRead = () => { if (RM) return; const H = innerHeight; fills.forEach(({
   const p = cl((H * .86 - r.top) / (r.height + H * .3)), k = p * (words.length + 4);
   words.forEach((w, i) => w.style.setProperty('--o', (.18 + .82 * cl(k - i)).toFixed(2))); }); };
 
-/* about: Carbon's held photograph; each step takes the centre, the line fills, the picture is wiped up */
+/* about: a held photograph; each step takes the centre, the line fills, the picture is wiped up */
 const ptsEl = $('#pts'), ptl = $$('.pt', ptsEl), pms = $$('.pm', ptsEl), pline = $('.pts-line b', ptsEl); let pi = 0;
 const setPt = i => { if (i === pi) return; pms.forEach(m => m.classList.remove('was')); pms[pi].classList.add('was'); pi = i;
   ptl.forEach((el, j) => el.classList.toggle('on', j === i)); pms.forEach((m, j) => m.classList.toggle('on', j === i)); };
@@ -1188,7 +1188,7 @@ rail.addEventListener('click', e => { if (moved) { e.preventDefault(); moved = f
 rail.addEventListener('dragstart', e => e.preventDefault());
 rail.addEventListener('wheel', e => { if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) e.stopPropagation(); }, {passive:true});
 
-/* contact: Carbon's close; the room opens out as it arrives and lifts away from the footer underneath */
+/* contact: the room opens out as it arrives and lifts away from the footer underneath */
 const ctw = $('.ct-wrap'), ctr = $('#contact');
 const drawCt = () => { if (RM) return; const r = ctw.getBoundingClientRect(), H = innerHeight, W = innerWidth; if (r.top > H || r.bottom < 0) return;
   const q = eio(cl((H - r.top) / (H * .8)));
