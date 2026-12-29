@@ -589,6 +589,16 @@ form .btn{justify-self:start;margin-top:20px}
 .js [data-ln].in .w{opacity:1;transform:none}
 .js [data-fd]{opacity:0;transform:translateY(30px);transition:opacity 1.1s var(--e-out),transform var(--t-rev) var(--e-out);transition-delay:calc(var(--d,0) * 1ms + 160ms)}
 .js [data-fd].in{opacity:1;transform:none}
+/* the hero glass: opacity on an ancestor switches backdrop-filter off until the fade ends, so the block only rises and the glass itself comes into focus */
+@media (prefers-reduced-motion:no-preference){
+.js .hero-side[data-fd]{opacity:1}
+.js .hero-side .gl{position:relative;background:none;-webkit-backdrop-filter:blur(0) saturate(1);backdrop-filter:blur(0) saturate(1);box-shadow:0 24px 60px rgba(27,40,56,0);transition:-webkit-backdrop-filter 1.1s var(--e-out),backdrop-filter 1.1s var(--e-out),box-shadow 1.1s var(--e-out);transition-delay:calc(var(--d,0) * 1ms + 160ms)}
+.js .hero-side .gl::before{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(140deg,rgba(244,241,234,.18),rgba(27,40,56,.2))}
+.js .hero-side .gl p{position:relative}
+.js .hero-side .gl::before,.js .hero-side .gl p,.js .hero-side .cta{opacity:0;transition:opacity 1.1s var(--e-out);transition-delay:calc(var(--d,0) * 1ms + 160ms)}
+.js .hero-side.in .gl{-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);box-shadow:0 24px 60px rgba(27,40,56,.16)}
+.js .hero-side.in .gl::before,.js .hero-side.in .gl p,.js .hero-side.in .cta{opacity:1}
+}
 .js [data-rv]{clip-path:inset(100% 0 0 0 round var(--r));transition:clip-path var(--t-img) var(--e-io);transition-delay:calc(var(--d,0) * 1ms)}
 .js [data-rv] img{scale:1.16;transition:scale 1.8s var(--e-out);transition-delay:calc(var(--d,0) * 1ms)}
 .js [data-rv].in{clip-path:inset(0 0 0 0 round var(--r))}
