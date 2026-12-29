@@ -885,7 +885,7 @@ form .btn{justify-self:start;margin-top:20px}
         <li class="on" style="--i:0"><figure><img src="hd/s2.jpg" alt="חדר רחצה בשלב הפירוק" loading="lazy"></figure><h3><button class="svc-b" type="button" aria-expanded="true" aria-controls="sd1">שיפוצים</button></h3><div class="d" id="sd1"><div><p>שיפוצים מלאים וחלקיים של בתים ודירות, שינוי חלוקת חללים ושיפוץ חדרי רחצה.</p></div></div></li>
         <li style="--i:1"><figure><img src="hd/s-build.jpg" alt="קיר בלוקים בשלב הבנייה" loading="lazy"></figure><h3><button class="svc-b" type="button" aria-expanded="false" aria-controls="sd0">בנייה</button></h3><div class="d" id="sd0"><div><p>תוספות והרחבות במבנים קיימים, כולל תוספת קומה, כחלק מהתאמת הבית לצרכים שלכם.</p></div></div></li>
         <li style="--i:2"><figure><img src="hd/be/u3.jpg" alt="חדר רחצה גמור בחיפוי ורוד ותכלת" loading="lazy"></figure><h3><button class="svc-b" type="button" aria-expanded="false" aria-controls="sd2">גמר ומעטפת מלאה</button></h3><div class="d" id="sd2"><div><p>מרכזים את העבודות ובעלי המקצוע הנדרשים לפרויקט, מתשתיות ועד לפרטי הגמר.</p></div></div></li>
-        <li style="--i:3"><figure><img src="hd/f/f04.jpg" alt="פתח רחב בקיר בזמן עבודות שלד" loading="lazy"></figure><h3><button class="svc-b" type="button" aria-expanded="false" aria-controls="sd3">שירותי קונסטרוקציה ופיקוח</button></h3><div class="d" id="sd3"><div><p>קונסטרוקציה ופיקוח על העבודות, בהובלת בר שרף, הנדסאי בניין וקונסטרוקטור.</p></div></div></li>
+        <li style="--i:3"><figure><img src="hd/f/f04.jpg" alt="פתח רחב בקיר בזמן עבודות שלד" loading="lazy"></figure><h3><button class="svc-b" type="button">שירותי קונסטרוקציה ופיקוח</button></h3></li>
       </ul>
       <a class="tlink svc-more" href="services.html"><span>לכל השירותים</span></a>
     </div>
@@ -1175,7 +1175,7 @@ ptl.slice(1).forEach(el => el.classList.remove('on'));
 /* services: hover (or focus, or a tap) opens a title and changes the photograph */
 const items = $$('.svc-list li'), lys = $$('.svc-m .ly'); let sc = 0;
 const setSvc = i => { if (i === sc) return; lys.forEach(l => l.classList.remove('was')); lys[sc].classList.add('was'); sc = i;
-  items.forEach((li, j) => { li.classList.toggle('on', j === i); $('.svc-b', li).setAttribute('aria-expanded', j === i); });
+  items.forEach((li, j) => { li.classList.toggle('on', j === i); const s = $('.svc-b', li); if (s.hasAttribute('aria-controls')) s.setAttribute('aria-expanded', j === i); });
   lys.forEach((l, j) => l.classList.toggle('on', j === i)); };
 items.forEach((li, i) => { const b = $('.svc-b', li);
   b.addEventListener('mouseenter', () => { if (!MOB.matches) setSvc(i); });
