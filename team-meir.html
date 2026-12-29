@@ -876,20 +876,23 @@ form .btn{justify-self:start;margin-top:20px}
 .tcard .rl{display:block;margin-top:6px;color:var(--mute);font-size:var(--f-lead)}
 .tcard .ar{width:22px;height:22px;flex:none;transition:transform var(--t-nav) var(--e-out)}
 .tcard a:hover .ar{transform:translateX(-5px)}
-.tpp{padding:calc(var(--hh,96px) + clamp(40px,5vw,96px)) 0 var(--sp)}
-.tpp .back{grid-column:1 / -1;justify-self:start;color:var(--steel);margin-bottom:clamp(24px,2.6vw,44px)}
-.tpp .im{grid-column:1 / 6;width:70%;border-radius:var(--r);overflow:hidden;aspect-ratio:4 / 5;align-self:start}
+/* personal pages: the whole introduction (photo, bio, phone, button) fits the first screen */
+.tpp{padding:calc(var(--hh,96px) + clamp(14px,3.4svh,56px)) 0 clamp(20px,4svh,72px)}
+.tpp .back{grid-column:1 / -1;justify-self:start;color:var(--steel);margin-bottom:clamp(12px,2.6svh,36px)}
+.tpp .im{grid-column:1 / 5;grid-row:2;align-self:start;justify-self:start;height:min(100svh - var(--hh,96px) - clamp(100px,17svh,200px),35vw,760px);max-width:100%;border-radius:var(--r);overflow:hidden;aspect-ratio:4 / 5}
 .tpp .im img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
-.tpp .tx{grid-column:5 / 12;grid-row:2;align-self:start}
-.tpp .im{grid-row:2}
-.tpp h1{margin-top:-.08em}
-.tpp h1{font-weight:300;font-size:clamp(48px,6vw,112px);line-height:1;letter-spacing:-.02em}
-.tpp .rl{margin-top:clamp(14px,1.4vw,22px);font-weight:300;font-size:var(--f-h3);color:var(--steel)}
-.tpp .bio{margin-top:clamp(28px,2.8vw,48px);max-width:34em;font-size:var(--f-lead);line-height:1.6}
-.tpp .bio p+p{margin-top:.9em}
-.tpp .contacts{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin-top:clamp(28px,2.8vw,48px);padding-top:clamp(20px,2vw,32px);border-top:1px solid var(--hair);font-size:var(--f-lead)}
+.tpp .tx{grid-column:5 / 13;grid-row:2;align-self:stretch;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto auto 1fr;max-width:940px}
+.tpp h1,.tpp .rl,.tpp .bio{grid-column:1 / -1}
+.tpp h1{margin-top:-.08em;font-weight:300;font-size:clamp(40px,min(5.4vw,9svh),104px);line-height:1;letter-spacing:-.02em}
+.tpp .rl{margin-top:clamp(6px,1.3svh,18px);font-weight:300;font-size:clamp(19px,min(1.9vw,3.2svh),32px);line-height:1.25;color:var(--steel)}
+.tpp .bio{margin-top:clamp(12px,2.8svh,40px);font-size:clamp(16px,min(1.3vw,2.35svh),21px);line-height:1.55}
+.tpp .bio p+p{margin-top:.65em}
+.tpp .contacts,.tpp .cta{align-self:end;height:100%;margin-top:0;padding-top:clamp(10px,2svh,26px);border-top:1px solid var(--hair)}
+.tpp .bio{padding-bottom:clamp(12px,2.6svh,36px)}
+.tpp .contacts{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;font-size:var(--f-lead)}
 .tpp .contacts a{min-height:44px;display:inline-flex;align-items:center;color:var(--navy)}
-.tpp .cta{margin-top:clamp(32px,3vw,56px)}
+.tpp .cta{display:flex;align-items:flex-start;padding-top:calc(clamp(10px,2svh,26px) + 14px)}
+@media (min-width:1200px) and (min-height:740px){.tpp .tx{grid-column:5 / 12}}
 .tmo{padding:0 0 var(--sp)}
 .tmo h2{grid-column:1 / -1;padding-top:clamp(28px,2.6vw,44px);border-top:1px solid var(--hair);font-weight:300;font-size:var(--f-h3)}
 .tmo .tcards{margin-top:clamp(28px,2.6vw,44px);grid-template-columns:repeat(4,1fr)}
@@ -901,10 +904,17 @@ form .btn{justify-self:start;margin-top:20px}
   .tcards li:first-child:nth-last-child(3) .im{aspect-ratio:4 / 3}
   .tmo .tcards{grid-template-columns:1fr 1fr}
   .tcard .nm{font-size:22px;margin-top:14px}.tcard .rl{font-size:15px}
-  .tpp .im,.tpp .tx{grid-column:1 / -1}
-  .tpp .im{aspect-ratio:4 / 4.4;width:70%}
-  .tpp .tx{grid-row:2;margin-top:0}
-  .tpp .im{grid-row:3;margin-top:40px}
+  /* phone and tablet: photo beside the name, then phone and button, then the bio */
+  .tpp{padding-top:calc(var(--hh,72px) + 14px);padding-bottom:var(--sp)}
+  .tpp .wrap{grid-template-columns:clamp(104px,30vw,220px) 1fr;column-gap:clamp(16px,4vw,32px)}
+  .tpp .back{margin-bottom:12px}
+  .tpp .tx{display:contents}
+  .tpp .im{grid-column:1;grid-row:2 / 5;width:100%;height:auto;align-self:start}
+  .tpp h1{grid-column:2;grid-row:2;margin-top:0;font-size:clamp(32px,9vw,64px)}
+  .tpp .rl{grid-column:2;grid-row:3;margin-top:6px;font-size:clamp(16px,2.6vw,22px)}
+  .tpp .contacts{grid-column:2;grid-row:4;height:auto;align-self:end;margin-top:4px;padding-top:0;border-top:0;font-size:clamp(16px,2.4vw,20px)}
+  .tpp .cta{grid-column:1 / -1;grid-row:5;height:auto;margin-top:16px;padding-top:0;border-top:0}
+  .tpp .bio{grid-column:1 / -1;grid-row:6;margin-top:20px;padding:18px 0 0;border-top:1px solid var(--hair);font-size:clamp(16px,2.3vw,19px)}
 }
 
 </style>
