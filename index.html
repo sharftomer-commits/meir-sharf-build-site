@@ -291,7 +291,7 @@ a.pm:hover img{transform:scale(1.03)}
 .svc-list li::before{content:"";position:absolute;inset:0 0 auto;height:1px;background:var(--hair);transform-origin:right;transition:transform 1.3s var(--e-io);transition-delay:calc(var(--i,0) * 120ms + 200ms)}
 .svc-list li:last-child::after{content:"";position:absolute;inset:auto 0 0;height:1px;background:var(--hair)}
 .js .svc-list:not(.in) li::before{transform:scaleX(0)}
-.svc-list h3{margin:0;font-weight:300;font-size:var(--f-xl);line-height:1.05;letter-spacing:-.02em}
+.svc-list h3{margin:0;font-weight:300;font-size:calc(var(--f-xl) * .9);line-height:1.05;letter-spacing:-.02em}
 .svc-b{display:block;width:100%;padding:0;border:0;background:none;text-align:start;font:inherit;letter-spacing:inherit;color:inherit;cursor:pointer;transform:scale(.8);transform-origin:100% 50%;transition:opacity .7s var(--e-out),transform .9s var(--e-out)}
 .svc-b:focus-visible{outline-offset:6px}
 .svc-list .d{display:grid;grid-template-rows:0fr;transition:grid-template-rows .8s var(--e-out)}
@@ -656,7 +656,7 @@ form .btn{justify-self:start;margin-top:20px}
   .pt .pt-ph{display:block;width:min(78%,360px);aspect-ratio:4/5;margin-bottom:22px}.pt:first-of-type .pt-ph{width:100%;max-width:520px;aspect-ratio:3/2}
   .pt:first-of-type .pt-ph{width:100%;aspect-ratio:4/3}
   .pts-media{display:none}
-  .svc-list .svc-b{opacity:1;transform:none;cursor:default}
+  .svc-list .svc-b{opacity:1;transform:none;cursor:default;white-space:normal;text-wrap:balance}
   .svc-list h3{font-size:clamp(38px,11vw,52px)}
   .svc-list .d{grid-template-rows:1fr}
   .svc-list .d p{opacity:1;transform:none}
@@ -885,6 +885,7 @@ form .btn{justify-self:start;margin-top:20px}
         <li class="on" style="--i:0"><figure><img src="hd/s2.jpg" alt="חדר רחצה בשלב הפירוק" loading="lazy"></figure><h3><button class="svc-b" type="button" aria-expanded="true" aria-controls="sd1">שיפוצים</button></h3><div class="d" id="sd1"><div><p>שיפוצים מלאים וחלקיים של בתים ודירות, שינוי חלוקת חללים ושיפוץ חדרי רחצה.</p></div></div></li>
         <li style="--i:1"><figure><img src="hd/s-build.jpg" alt="קיר בלוקים בשלב הבנייה" loading="lazy"></figure><h3><button class="svc-b" type="button" aria-expanded="false" aria-controls="sd0">בנייה</button></h3><div class="d" id="sd0"><div><p>תוספות והרחבות במבנים קיימים, כולל תוספת קומה, כחלק מהתאמת הבית לצרכים שלכם.</p></div></div></li>
         <li style="--i:2"><figure><img src="hd/be/u3.jpg" alt="חדר רחצה גמור בחיפוי ורוד ותכלת" loading="lazy"></figure><h3><button class="svc-b" type="button" aria-expanded="false" aria-controls="sd2">גמר ומעטפת מלאה</button></h3><div class="d" id="sd2"><div><p>מרכזים את העבודות ובעלי המקצוע הנדרשים לפרויקט, מתשתיות ועד לפרטי הגמר.</p></div></div></li>
+        <li style="--i:3"><figure><img src="hd/f/f04.jpg" alt="פתח רחב בקיר בזמן עבודות שלד" loading="lazy"></figure><h3><button class="svc-b" type="button" aria-expanded="false" aria-controls="sd3">שירותי קונסטרוקציה ופיקוח</button></h3><div class="d" id="sd3"><div><p>קונסטרוקציה ופיקוח על העבודות, בהובלת בר שרף, הנדסאי בניין וקונסטרוקטור.</p></div></div></li>
       </ul>
       <a class="tlink svc-more" href="services.html"><span>לכל השירותים</span></a>
     </div>
@@ -892,6 +893,7 @@ form .btn{justify-self:start;margin-top:20px}
       <div class="ly on"><img src="hd/s2.jpg" alt="" loading="lazy"></div>
       <div class="ly"><img src="hd/s-build.jpg" alt="" loading="lazy"></div>
       <div class="ly"><img src="hd/be/u3.jpg" alt="" loading="lazy"></div>
+      <div class="ly"><img src="hd/f/f04.jpg" alt="" loading="lazy"></div>
     </div>
   </div>
   <div class="wrap one">
@@ -1078,7 +1080,7 @@ const noWidow = el => { const tn = []; const w = document.createTreeWalker(el, N
     let k = v.length; while (need > 0) { const m = v.slice(0, k).search(/[ \t\n\r]+[^ \t\n\r]*$/); if (m < 0) break;
       const end = v.slice(m).match(/^[ \t\n\r]+/)[0].length; v = v.slice(0, m) + '\u00A0' + v.slice(m + end); k = m; need--; }
     t.textContent = v; if (need > 0 && i > 0 && /[^ \t\n\r]/.test(v)) { /* words continue into the node before */ } } };
-$$('main p, main h3, main h4, main summary, .hero h1 .s, .read h2, .fill').forEach(el => { if (!el.closest('.contacts,.who,form,.cmp-frame,.meta,.rail')) noWidow(el); });
+$$('main p, main h3, main h4, main summary, .hero h1 .s, .read h2, .fill').forEach(el => { if (!el.closest('.contacts,.who,form,.cmp-frame,.meta,.rail') && !el.matches('.svc-list h3')) noWidow(el); });
 const LN = $$('[data-ln]'); LN.forEach(split); $$('.read h2, .fill').forEach(split);
 const relines = () => LN.forEach(lines);
 (document.fonts ? document.fonts.ready : Promise.resolve()).then(relines); relines();
