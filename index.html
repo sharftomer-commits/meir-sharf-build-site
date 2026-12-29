@@ -1204,7 +1204,7 @@ if (lenis) lenis.on('scroll', () => { cancelAnimationFrame(raf); raf = 0; frameF
 let rt; addEventListener('resize', () => { req(); drawRail(); clearTimeout(rt); rt = setTimeout(relines, 150); });
 frameFn(); drawRail();
 
-/* form: posts to the endpoint in Tomer's Lovable project, which saves the lead and emails it through Resend.
+/* form: posts to the endpoint in Tomer's Lovable project, which emails the lead through Resend and does not store it.
    No key lives here. If the endpoint ever moves, change FORM_URL only. */
 const FORM_URL = 'https://meirsharfbuild.com/api/public/contact';
 const form = $('#form'), note = $('#f-note'), fBtn = $('button[type=submit]', form), fLbl = $('span', fBtn), fTxt = fLbl.textContent;
@@ -1222,9 +1222,9 @@ form.addEventListener('submit', async e => { e.preventDefault(); if (fBusy) retu
     const r = await fetch(FORM_URL, {method:'POST', headers:{'Content-Type':'application/json'}, signal:ac.signal,
       body:JSON.stringify({requestId:fId, name:v('name'), phone:v('phone'), message:v('message'), company:v('company')})});
     const d = await r.json().catch(() => ({}));
-    if (!r.ok || !d.saved) throw new Error(r.status);
+    if (!r.ok || d.emailSent === false || !(d.sent || d.saved)) throw new Error(r.status);
     form.reset(); fId = null; note.textContent = 'תודה, הפנייה התקבלה. נחזור אליכם בהקדם.';
-  } catch { note.textContent = 'הפנייה לא נשלחה. אפשר לנסות שוב, או לכתוב לנו בוואטסאפ.'; }
+  } catch { note.innerHTML = 'הפנייה לא נשלחה. אפשר לנסות שוב, או <a href="'+$('a.wa').href+'" target="_blank" rel="noopener" style="text-decoration:underline">לכתוב לנו בוואטסאפ</a>.'; }
   clearTimeout(tm); fBusy = false; fBtn.disabled = false; fLbl.textContent = fTxt; });
 
 /* hero builds once the intro clears */
